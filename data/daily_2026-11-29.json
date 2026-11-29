@@ -1,0 +1,55 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "title": "太空奇观：阿波罗17号VIP站点立体图",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+   "summary": "NASA发布了一张阿波罗17号登月点的立体图，让我们仿佛置身月球表面。",
+   "interpretation": "这张图展示了人类登月的地点，让我们了解太空探索的历史和成就。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 5,
+   "grade_reason": "与太空探索相关，激发学生对宇宙的兴趣，适合课堂拓展。"
+  },
+  {
+   "title": "詹姆斯·韦伯望远镜发现13亿年前的原始星系",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+   "summary": "科学家利用詹姆斯·韦伯望远镜发现了一个13亿年前的原始星系，揭示了宇宙的起源。",
+   "interpretation": "这个发现有助于我们了解宇宙的起源和演化，激发学生对宇宙的兴趣。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 5,
+   "grade_reason": "与宇宙探索相关，适合课堂拓展。"
+  },
+  {
+   "title": "科学家发现长寿秘诀：少吃点",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+   "summary": "科学家发现少吃点可以让人更健康，延长寿命。",
+   "interpretation": "这项研究揭示了饮食与健康之间的关系，有助于我们了解如何保持健康。",
+   "knowledge": "四下《营养与健康》",
+   "grade": 4,
+   "grade_reason": "与营养健康相关，适合课堂拓展。"
+  },
+  {
+   "title": "巨型海龟为适应气候变化，选择新巢穴",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "summary": "为了适应气候变化，巨型海龟选择在厄瓜多尔较凉爽的海岸线建立新巢穴。",
+   "interpretation": "这个发现展示了生物如何适应环境变化，让我们了解生物多样性。",
+   "knowledge": "四下《生物与环境》",
+   "grade": 4,
+   "grade_reason": "与生物多样性相关，适合课堂拓展。"
+  },
+  {
+   "title": "科学家将难以回收的塑料转化为高性能润滑油",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+   "summary": "科学家发现了一种将难以回收的塑料转化为高性能润滑油的方法，有助于解决塑料污染问题。",
+   "interpretation": "这个发现有助于解决塑料污染问题，让我们了解环保的重要性。",
+   "knowledge": "四下《环境保护》",
+   "grade": 4,
+   "grade_reason": "与环保相关，适合课堂拓展。"
+  }
+ ]
+}
