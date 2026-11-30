@@ -1,10 +1,17 @@
 [
  {
   "source": "NASA News",
-  "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-  "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-  "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
-  "date": "2026-11-28"
+  "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+  "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+  "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carry…",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "NASA News",
+  "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+  "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+  "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "date": "2026-11-29"
  },
  {
   "source": "NASA News",
@@ -15,31 +22,73 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-  "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
+  "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+  "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differ…",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+  "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change…",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+  "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic tr…",
+  "date": "2026-11-30"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+  "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the ev…",
+  "date": "2026-11-30"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+  "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Why damaged nerves struggle to heal may come down to a single protein",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+  "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+  "summary": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in expo…",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+  "summary": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain…",
   "date": "2026-11-28"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-  "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered …",
-  "date": "2026-11-28"
+  "title": "Black hole collisions may obey a surprisingly simple law of nature",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+  "summary": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting b…",
+  "date": "2026-11-29"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-  "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life…",
-  "date": "2026-11-28"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-  "summary": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a maj…",
-  "date": "2026-11-27"
+  "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+  "summary": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonve…",
+  "date": "2026-11-29"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -49,52 +98,10 @@
   "date": "2026-11-27"
  },
  {
-  "source": "ScienceDaily-Top Science",
-  "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-  "summary": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises questions about how historical biases have s…",
-  "date": "2026-11-27"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "This 345-million-year-old fossil had scientists fooled for decades",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-  "summary": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a primitive aquatic or amphibious creature rather than an early reptile. The discovery …",
-  "date": "2026-11-26"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "The surprising reason women seem better at multitasking than men",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm",
-  "summary": "Men and women appear to be similarly capable of multitasking, but men are more than twice as likely to ignore conversation while juggling multiple activities. Researchers believe this unexpected difference may help explain why women are widely perceived as better multitaskers.",
-  "date": "2026-11-26"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "For decades, scientists may have misunderstood how brain cells work",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
-  "summary": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovered that although some neurons are dedicate…",
-  "date": "2026-11-26"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Scientists discover signs of a hidden extinction crisis deep beneath the ocean",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
-  "summary": "The deep sea has long been considered a safe haven for marine life, but new genetic research suggests a hidden biodiversity crisis may be unfolding far beneath the waves. Scientists analyzing more than a decade of genetic data from five species of deep-sea fish and shrimp in the Gulf discovered trou…",
-  "date": "2026-11-27"
- },
- {
   "source": "ScienceDaily-Technology",
   "title": "Scientists create stunning, non-fading paint without a single pigment",
   "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
   "summary": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silicon spheres to produce durable colors that remain consistent from different viewing angles. The coati…",
   "date": "2026-11-28"
- },
- {
-  "source": "ScienceDaily-Technology",
-  "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-  "summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental…",
-  "date": "2026-11-27"
  }
 ]

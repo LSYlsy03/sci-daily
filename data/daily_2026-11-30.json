@@ -1,0 +1,55 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "title": "太空快递车送新宝贝上太空",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "summary": "NASA的太空快递车又出发了，给国际空间站送去了新的科学实验和物资。",
+   "interpretation": "NASA的太空快递车成功将科学实验和物资送到国际空间站，为太空研究提供了更多资源。",
+   "knowledge": "六上《工具与技术》",
+   "grade": 5,
+   "grade_reason": "与科学课内容直接相关，激发学生对太空探索的兴趣。"
+  },
+  {
+   "title": "太空中的神秘云朵",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+   "summary": "太空中的神秘云朵，让我们看到了宇宙的奇妙。",
+   "interpretation": "科学家通过图片揭示了宇宙中神秘的分子云，增加了我们对宇宙的了解。",
+   "knowledge": "四上《宇宙》",
+   "grade": 4,
+   "grade_reason": "适合小学生了解宇宙的神秘之处。"
+  },
+  {
+   "title": "月亮的秘密",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
+   "summary": "月亮上的秘密，科学家们发现了新发现。",
+   "interpretation": "科学家通过观察月亮，发现了新的科学现象，增加了我们对月亮的了解。",
+   "knowledge": "四上《宇宙》",
+   "grade": 4,
+   "grade_reason": "适合小学生了解月亮的奥秘。"
+  },
+  {
+   "title": "神奇药物改变大脑",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+   "summary": "一种神奇药物可以改变大脑，科学家们发现了新发现。",
+   "interpretation": "科学家研究发现，一种药物可以改变大脑的活动模式，对医学研究有重要意义。",
+   "knowledge": "五上《人体》",
+   "grade": 4,
+   "grade_reason": "适合小学生了解大脑的奥秘。"
+  },
+  {
+   "title": "地球的古老秘密",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+   "summary": "地球的古老秘密，科学家们发现了新发现。",
+   "interpretation": "科学家通过研究古老岩石，发现了地球地质历史的重大变化，对地球科学有重要意义。",
+   "knowledge": "五上《地球与宇宙》",
+   "grade": 4,
+   "grade_reason": "适合小学生了解地球的奥秘。"
+  }
+ ]
+}
