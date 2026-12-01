@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "title": "太空中的超级月亮和星星聚会",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+   "summary": "超级月亮在星星簇旁边闪耀，美得像童话。",
+   "interpretation": "这是月亮在接近地球时看起来特别大的现象，和星星一起，让我们看到了宇宙的美丽。",
+   "knowledge": "四上《宇宙》",
+   "grade": 5,
+   "grade_reason": "直观展示宇宙之美，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "太空中的两颗小行星相撞后景象",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+   "summary": "两颗小行星相撞后，太空中的景象变得特别。",
+   "interpretation": "科学家通过望远镜拍摄到了小行星相撞后的景象，让我们了解宇宙中的撞击事件。",
+   "knowledge": "四上《宇宙》",
+   "grade": 4,
+   "grade_reason": "通过图片展示宇宙中的撞击现象，适合小学生理解。"
+  },
+  {
+   "title": "科学家发现一种能阻止子弹的金属泡沫",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+   "summary": "这种轻便的金属泡沫可以大大提高汽车的安全性。",
+   "interpretation": "科学家发明了一种新型材料，可以吸收撞击能量，保护乘客安全。",
+   "knowledge": "五上《材料》",
+   "grade": 4,
+   "grade_reason": "介绍新材料的应用，激发学生对科学的兴趣。"
+  },
+  {
+   "title": "科学家用活脑细胞制造计算机",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "summary": "科学家用活脑细胞和电子设备制造了新型计算机。",
+   "interpretation": "这是人工智能领域的一项重大突破，可能会改变未来的计算机技术。",
+   "knowledge": "五上《信息技术》",
+   "grade": 4,
+   "grade_reason": "介绍人工智能的最新进展，激发学生对科技的兴趣。"
+  },
+  {
+   "title": "科学家发现一种神秘的深海生物",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+   "summary": "这种深海生物体内有一种特殊的细胞结构，可以产生养分。",
+   "interpretation": "科学家发现了深海中的一种新生物，揭示了深海生态的奥秘。",
+   "knowledge": "四下《生物》",
+   "grade": 4,
+   "grade_reason": "介绍深海生物的发现，激发学生对生物学的兴趣。"
+  }
+ ]
+}

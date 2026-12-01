@@ -1,38 +1,66 @@
 [
  {
   "source": "NASA News",
-  "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-  "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-  "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carry…",
-  "date": "2026-11-29"
+  "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+  "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte…",
+  "date": "2026-12-01"
  },
  {
   "source": "NASA News",
-  "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-  "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-  "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
-  "date": "2026-11-29"
+  "title": "Nor’easter Churns Atlantic Waters",
+  "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+  "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+  "date": "2026-12-01"
  },
  {
   "source": "NASA News",
-  "title": "APOD: 2026 November 27 – The Moon Watchers",
-  "link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-  "summary": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
-  "date": "2026-11-27"
+  "title": "Hubble Studies Galaxy Similar to Milky Way",
+  "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+  "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would loo…",
+  "date": "2026-11-30"
+ },
+ {
+  "source": "NASA News",
+  "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+  "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+  "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "date": "2026-11-30"
+ },
+ {
+  "source": "NASA News",
+  "title": "Alpenglow Bathes Himalayas in Gold",
+  "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+  "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+  "date": "2026-11-30"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-  "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differ…",
-  "date": "2026-11-29"
+  "title": "600 years of collective happiness research points to one surprisingly simple secret",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+  "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious…",
+  "date": "2026-11-30"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-  "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change…",
-  "date": "2026-11-29"
+  "title": "This bullet-stopping metal foam could make cars dramatically safer",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+  "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from…",
+  "date": "2026-11-30"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Ancient skulls challenge decades of thinking about human evolution",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+  "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping huma…",
+  "date": "2026-12-01"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+  "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of li…",
+  "date": "2026-12-01"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -89,13 +117,6 @@
   "link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
   "summary": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonve…",
   "date": "2026-11-29"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-  "summary": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental windows was linked to poorer academic performance and weaker wor…",
-  "date": "2026-11-27"
  },
  {
   "source": "ScienceDaily-Technology",
