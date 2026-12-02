@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "title": "太空中的奇妙星海",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+   "summary": "太空望远镜捕捉到一片璀璨的星海。",
+   "interpretation": "这是由哈勃太空望远镜拍摄的一张星系照片，展示了宇宙中星星的美丽和宇宙的浩瀚。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "直观展示宇宙的美丽，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "太空种子种植新希望",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+   "summary": "科学家在模拟月球土壤中成功种植了土豆。",
+   "interpretation": "这项研究为未来在月球上种植作物提供了可能，对太空探索具有重要意义。",
+   "knowledge": "六上《环境与人类》",
+   "grade": 4,
+   "grade_reason": "与太空探索和环境保护相关，适合拓展学生的知识面。"
+  },
+  {
+   "title": "超级月亮和流星雨",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+   "summary": "12月将出现超级月亮和流星雨。",
+   "interpretation": "超级月亮和流星雨是天文现象，观察它们可以让学生了解宇宙的奥秘。",
+   "knowledge": "四下《天文》",
+   "grade": 4,
+   "grade_reason": "与天文现象相关，适合激发学生对天文的兴趣。"
+  },
+  {
+   "title": "新药帮助减肥",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+   "summary": "一种新药可以帮助人们即使吃高脂肪和糖的食物也能保持苗条。",
+   "interpretation": "这项研究有助于了解人体代谢机制，对健康科学有重要意义。",
+   "knowledge": "四下《生物》",
+   "grade": 3,
+   "grade_reason": "与生物科学相关，适合拓展学生的知识面。"
+  },
+  {
+   "title": "古老头骨挑战人类进化理论",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+   "summary": "古代头骨的研究挑战了人类进化的传统观点。",
+   "interpretation": "这项研究有助于我们更深入地了解人类进化过程，对生物学研究有重要意义。",
+   "knowledge": "四下《生物》",
+   "grade": 3,
+   "grade_reason": "与生物学相关，适合拓展学生的知识面。"
+  }
+ ]
+}
