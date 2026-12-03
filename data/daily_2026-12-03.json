@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-03",
+ "items": [
+  {
+   "title": "太空旅行新篇章：NASA领导人的退休与未来计划",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+   "summary": "NASA的一位重要领导人即将退休，但太空探索的脚步不会停止。",
+   "interpretation": "NASA的领导人退休，意味着新的太空探索计划即将启动，这对未来的太空旅行非常重要。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 5,
+   "grade_reason": "与太空探索直接相关，能激发学生对宇宙的好奇心。"
+  },
+  {
+   "title": "太空站的新太阳能板：为太空研究提供更多能量",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+   "summary": "宇航员在太空站上安装了新的太阳能板，为太空研究提供更多能量。",
+   "interpretation": "太阳能板是太空站的重要能源，它让宇航员可以在太空中进行更多研究。",
+   "knowledge": "六上《能源与能源转换》",
+   "grade": 5,
+   "grade_reason": "与能源转换和太空探索相关，适合六年级学生了解能源的重要性。"
+  },
+  {
+   "title": "用卫星管理水资源：新墨西哥州的水资源管理新方法",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+   "summary": "NASA用卫星技术帮助管理水资源，保护我们的地球。",
+   "interpretation": "通过卫星技术，我们可以更有效地管理水资源，保护我们的环境。",
+   "knowledge": "四下《环境与资源》",
+   "grade": 4,
+   "grade_reason": "与水资源管理相关，适合四年级学生了解水资源的重要性。"
+  },
+  {
+   "title": "混合动力飞机引擎：NASA的新突破",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+   "summary": "NASA研发的混合动力飞机引擎更加高效，未来可能改变我们的飞行方式。",
+   "interpretation": "这种新型引擎可以减少能源消耗，对环境保护有重要意义。",
+   "knowledge": "五上《能源与能源转换》",
+   "grade": 4,
+   "grade_reason": "与能源转换和环境保护相关，适合五年级学生了解能源的重要性。"
+  },
+  {
+   "title": "太空中的科学家：帕特里夏·奥尔特兹的故事",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+   "summary": "一位女性科学家在太空中的工作，让我们了解到太空探索的艰辛与乐趣。",
+   "interpretation": "这位科学家的故事告诉我们，女性在科学领域同样可以做出重要贡献。",
+   "knowledge": "五上《科学家的故事》",
+   "grade": 4,
+   "grade_reason": "适合五年级学生了解科学家的故事，激发他们对科学的兴趣。"
+  }
+ ]
+}
