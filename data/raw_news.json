@@ -1,38 +1,17 @@
 [
  {
   "source": "NASA News",
-  "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-  "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-  "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the …",
-  "date": "2026-12-03"
+  "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+  "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte…",
+  "date": "2026-12-04"
  },
  {
   "source": "NASA News",
-  "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-  "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-  "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-  "date": "2026-12-03"
- },
- {
-  "source": "NASA News",
-  "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-  "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-  "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launc…",
-  "date": "2026-12-03"
- },
- {
-  "source": "NASA News",
-  "title": "I Am Artemis: Patricia Ortiz",
-  "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-  "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is act…",
-  "date": "2026-12-03"
- },
- {
-  "source": "NASA News",
-  "title": "Astronaut Installs IROSA",
-  "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-  "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more t…",
-  "date": "2026-12-03"
+  "title": "Major Storm Soaks Southern California",
+  "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+  "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+  "date": "2026-12-04"
  },
  {
   "source": "NASA News",
@@ -56,18 +35,25 @@
   "date": "2026-12-03"
  },
  {
-  "source": "NASA News",
-  "title": "America’s First Homestead Claim",
-  "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-  "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+  "source": "ScienceDaily-Top Science",
+  "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+  "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communica…",
   "date": "2026-12-03"
  },
  {
-  "source": "NASA News",
-  "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-  "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-  "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and…",
-  "date": "2026-12-02"
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+  "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle str…",
+  "date": "2026-12-04"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+  "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bo…",
+  "date": "2026-12-04"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -82,6 +68,13 @@
   "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
   "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar …",
   "date": "2026-12-01"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+  "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them. However, the identified var…",
+  "date": "2026-12-03"
  },
  {
   "source": "ScienceDaily-Top Science",

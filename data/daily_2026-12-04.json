@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "title": "太空奇观：水星北半球的神秘面纱",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+   "summary": "科学家用BepiColombo探测器捕捉到了水星北半球的美景。",
+   "interpretation": "科学家通过探测器拍摄到了水星北半球的照片，让我们能一睹它的神秘面貌，这有助于我们更好地了解太阳系。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 5,
+   "grade_reason": "与宇宙探索相关，激发学生对天文学的兴趣。"
+  },
+  {
+   "title": "加州暴雨：极端天气下的自然奇观",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+   "summary": "加州遭遇极端降雨，科学家在研究这场暴雨。",
+   "interpretation": "极端天气现象对地球环境有重要影响，科学家通过研究这些现象，可以帮助我们更好地应对气候变化。",
+   "knowledge": "四下《天气与气候》",
+   "grade": 4,
+   "grade_reason": "与天气和气候相关，有助于学生了解自然现象。"
+  },
+  {
+   "title": "火星车感恩节计划：探索火星的奇妙世界",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+   "summary": "火星车在感恩节期间执行了丰富的科学任务。",
+   "interpretation": "火星车在火星上执行科学任务，帮助我们了解火星的环境和地质结构。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 4,
+   "grade_reason": "与火星探索相关，激发学生对太空的兴趣。"
+  },
+  {
+   "title": "科学家发现治疗骨质疏松的新方法",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+   "summary": "科学家发现了一种新的分子开关，可以帮助治疗骨质疏松。",
+   "interpretation": "这项研究为治疗骨质疏松提供了新的思路，有助于提高老年人的生活质量。",
+   "knowledge": "五上《人体与疾病》",
+   "grade": 4,
+   "grade_reason": "与人体健康相关，有助于学生了解疾病和治疗方法。"
+  },
+  {
+   "title": "双峰猩猩巧妙过电网：动物智慧的体现",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+   "summary": "两只猩猩合作，巧妙地绕过了电网。",
+   "interpretation": "这个现象展示了动物之间的合作和智慧，让我们对动物世界有了更深的了解。",
+   "knowledge": "四下《动物与环境》",
+   "grade": 4,
+   "grade_reason": "与动物行为相关，有助于学生了解动物的生活习性。"
+  }
+ ]
+}
