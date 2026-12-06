@@ -1,31 +1,10 @@
 [
  {
   "source": "NASA News",
-  "title": "Sols 5091-5096: The Little Camera That Could",
-  "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-  "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce…",
+  "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+  "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+  "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte…",
   "date": "2026-12-05"
- },
- {
-  "source": "NASA News",
-  "title": "Artemis III Crew Inspects Orion",
-  "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-  "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the…",
-  "date": "2026-12-04"
- },
- {
-  "source": "NASA News",
-  "title": "NASA, Italy to Provide Update on Moon Base Plans",
-  "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-  "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par…",
-  "date": "2026-12-04"
- },
- {
-  "source": "NASA News",
-  "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-  "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-  "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th…",
-  "date": "2026-12-04"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -43,6 +22,20 @@
  },
  {
   "source": "ScienceDaily-Top Science",
+  "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+  "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to reli…",
+  "date": "2026-12-05"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "An extinct human species survived where scientists thought it couldn’t",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+  "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in s…",
+  "date": "2026-12-04"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
   "title": "Scientists discover fish from the 1800s still swimming in an American river",
   "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
   "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be…",
@@ -50,10 +43,17 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-  "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to cl…",
-  "date": "2026-12-04"
+  "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+  "summary": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
+  "date": "2026-12-05"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+  "summary": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the m…",
+  "date": "2026-12-05"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -85,34 +85,6 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Galileo may have built a remarkable telescope that history forgot",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-  "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of …",
-  "date": "2026-12-03"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-  "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecra…",
-  "date": "2026-12-02"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
-  "summary": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion o…",
-  "date": "2026-12-02"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
-  "summary": "A break in the clouds gave NASA’s Landsat 9 satellite a remarkable view of Russia’s highly active Shivelyuch volcano and its enormous summit caldera. The volcano’s unstable lava domes can unleash scorching avalanches of ash and rock, while powerful eruptions can disrupt air travel thousands of miles…",
-  "date": "2026-12-02"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
   "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
   "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
@@ -120,23 +92,9 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-  "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scien…",
-  "date": "2026-12-02"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "Lab-grown human embryo models have a surprising problem",
   "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
   "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnan…",
-  "date": "2026-12-03"
- },
- {
-  "source": "ScienceDaily-Technology",
-  "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-  "summary": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could…",
   "date": "2026-12-03"
  },
  {

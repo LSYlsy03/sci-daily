@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "title": "太空飞船的第一天，宇宙图片大揭秘！",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+   "summary": "一张太空飞船的图片，带你看看宇宙的奥秘。",
+   "interpretation": "这是NASA发布的太空飞船MESSENGER的第一天图片，展示了宇宙的美丽和神秘。",
+   "knowledge": "六上《宇宙与地球》",
+   "grade": 5,
+   "grade_reason": "图片直观，能激发学生对宇宙的兴趣，与科学课内容直接相关。"
+  },
+  {
+   "title": "关节疼痛补品竟可能加速老年痴呆！",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+   "summary": "关节疼痛的补品可能加速老年痴呆。",
+   "interpretation": "研究人员发现，一种常见的关节疼痛补品与老年痴呆的加速发展有关，提醒人们注意健康。",
+   "knowledge": "四下《人体健康》",
+   "grade": 4,
+   "grade_reason": "与人体健康相关，能引起学生的关注，但与科学课内容关联性较弱。"
+  },
+  {
+   "title": "老鹰捕食大猴子，改写人类进化史！",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+   "summary": "老鹰捕食大猴子，改写人类进化史。",
+   "interpretation": "研究人员发现，老鹰捕食大猴子，这可能改写了人类进化的历史。",
+   "knowledge": "四下《生物进化》",
+   "grade": 4,
+   "grade_reason": "与生物进化相关，能激发学生对生物进化的兴趣，与科学课内容直接相关。"
+  },
+  {
+   "title": "膝盖关节炎疼痛，这些方法最有效！",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+   "summary": "膝盖关节炎疼痛，这些方法最有效。",
+   "interpretation": "研究发现，膝盖关节炎的非药物治疗方法包括膝盖支架、水疗和运动，这些简单的方法可能比高科技替代品更有效。",
+   "knowledge": "四下《人体健康》",
+   "grade": 4,
+   "grade_reason": "与人体健康相关，能引起学生的关注，但与科学课内容关联性较弱。"
+  },
+  {
+   "title": "灭绝的人类在热带雨林中生存！",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+   "summary": "灭绝的人类在热带雨林中生存！",
+   "interpretation": "古代化石牙齿显示，直立人在数百万年前曾在热带雨林中生存，挑战了关于早期人类进化的长期假设。",
+   "knowledge": "四下《生物进化》",
+   "grade": 4,
+   "grade_reason": "与生物进化相关，能激发学生对生物进化的兴趣，与科学课内容直接相关。"
+  }
+ ]
+}
