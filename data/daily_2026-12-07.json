@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "title": "太空风的声音，你想听吗？",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "summary": "科学家捕捉到了太阳风的声音，你想听一听吗？",
+   "interpretation": "科学家通过特殊设备捕捉到了太阳风的声音，让我们能够听到宇宙中的神秘声音。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙知识直接相关，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "太阳能在地球上也能实现？",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+   "summary": "科学家们找到了让太阳能在地球上实现的方法。",
+   "interpretation": "科学家们研究出了一种新的理论，可以帮助我们在地球上实现太阳能的利用，这对我们未来的能源有很大的帮助。",
+   "knowledge": "五上《能源》",
+   "grade": 5,
+   "grade_reason": "与能源知识直接相关，有助于学生了解能源的利用。"
+  },
+  {
+   "title": "400年的船锁，密码终于解开",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+   "summary": "科学家们使用先进的CT扫描技术解开了一艘400多年前的船锁的密码。",
+   "interpretation": "这个发现解决了长达几个世纪的谜团，也让我们对历史有了更多的了解。",
+   "knowledge": "五上《历史》",
+   "grade": 5,
+   "grade_reason": "与历史知识直接相关，有助于学生了解历史的研究方法。"
+  },
+  {
+   "title": "美国河里发现180岁的鱼",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+   "summary": "科学家在美国河里发现了一条180岁的鱼。",
+   "interpretation": "这条鱼的存在让我们对生命的奥秘有了新的认识，也让我们更加珍惜生命。",
+   "knowledge": "四下《生物》",
+   "grade": 4,
+   "grade_reason": "与生物知识直接相关，有助于学生了解生物的多样性。"
+  },
+  {
+   "title": "40,000年前的艺术品，太神奇了",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+   "summary": "科学家在德国洞穴中发现了一组40,000年前的艺术品。",
+   "interpretation": "这些艺术品展示了早期人类的艺术水平，让我们对人类的历史有了更深的了解。",
+   "knowledge": "四上《历史》",
+   "grade": 4,
+   "grade_reason": "与历史知识直接相关，有助于学生了解人类的历史。"
+  }
+ ]
+}
