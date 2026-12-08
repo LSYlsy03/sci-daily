@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "title": "拉拉钻石，发现量子新力量",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+   "summary": "钻石的小瑕疵能变成超敏感的量子测量仪。",
+   "interpretation": "科学家通过拉伸或压缩钻石，改变了钻石缺陷发出的光，使其变成了微小的测量工具，这有助于开发新一代的量子传感器。",
+   "knowledge": "六上《工具与技术》",
+   "grade": 5,
+   "grade_reason": "与科学课内容直接相关，且对小学生有极大吸引力，能激发学生对科学的兴趣。"
+  },
+  {
+   "title": "天然抗生素，真菌投降了",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+   "summary": "一种天然抗生素让致命真菌失去了攻击力。",
+   "interpretation": "研究人员发现了一种名为gladiolin的天然细菌抗生素，能够有效地抑制一种可能致命的真菌的攻击性，为治疗真菌感染提供了新的思路。",
+   "knowledge": "四下《生物》",
+   "grade": 4,
+   "grade_reason": "与生物课内容相关，且有趣，能激发学生对生物多样性和生物技术的兴趣。"
+  },
+  {
+   "title": "金属小缺陷，解开量子谜题",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+   "summary": "科学家首次在金属中捕捉到电子波，证实了一个近一个世纪的量子预测。",
+   "interpretation": "科学家在金属中首次捕捉到电子波，证实了一个近一个世纪的量子预测，这有助于我们更好地理解量子世界。",
+   "knowledge": "五上《物理》",
+   "grade": 4,
+   "grade_reason": "与物理课内容相关，且能激发学生对量子物理的兴趣。"
+  },
+  {
+   "title": "天王星和海王星，看似双胞胎，实则不同源",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+   "summary": "天王星和海王星看起来像双胞胎，但它们的起源可能完全不同。",
+   "interpretation": "通过大气观测和复杂的计算机模型，研究人员发现天王星和海王星的深层大气成分存在显著差异，揭示了它们不同的起源。",
+   "knowledge": "五上《宇宙》",
+   "grade": 4,
+   "grade_reason": "与宇宙课内容相关，且能激发学生对天文学的兴趣。"
+  },
+  {
+   "title": "新药缩小肿瘤，攻克“不可治愈”突变",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
+   "summary": "一种新药通过针对一种曾经被认为是“不可治愈”的突变，显著缩小了胰腺和肺癌肿瘤。",
+   "interpretation": "这种新药通过针对一种曾经被认为是“不可治愈”的突变，显著缩小了胰腺和肺癌肿瘤，为癌症治疗提供了新的希望。",
+   "knowledge": "四下《健康》",
+   "grade": 3,
+   "grade_reason": "与健康课内容相关，且能激发学生对医学和健康的兴趣。"
+  }
+ ]
+}
