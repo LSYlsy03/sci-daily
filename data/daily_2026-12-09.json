@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "title": "太空发现：银河系外的新星球",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+   "summary": "科学家发现成千上万颗可能存在的系外行星。",
+   "interpretation": "科学家用望远镜发现了很多可能存在生命的星球，这是寻找外星生命的重要线索。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙知识直接相关，激发学生对宇宙的好奇心。"
+  },
+  {
+   "title": "NASA与意大利合作建造月球基地",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "summary": "NASA与意大利航天局合作，计划建造月球基地。",
+   "interpretation": "NASA与意大利航天局合作，计划在月球上建立基地，这是人类太空探索的重要一步。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与太空探索和月球知识直接相关，适合六年级学生了解。"
+  },
+  {
+   "title": "亚马逊森林中的神秘火焰",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+   "summary": "科学家在亚马逊森林中发现了难以察觉的小火。",
+   "interpretation": "科学家通过卫星数据发现了亚马逊森林中的小火，这有助于我们更好地了解森林火灾。",
+   "knowledge": "四下《环境与人类》",
+   "grade": 4,
+   "grade_reason": "与环境保护和地球科学相关，适合四年级学生了解。"
+  },
+  {
+   "title": "火星车发现条纹岩石",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+   "summary": "火星车在火星上发现了类似斑马的条纹。",
+   "interpretation": "火星车在火星上发现了有趣的岩石条纹，这有助于我们了解火星的地质特征。",
+   "knowledge": "五上《地球与宇宙》",
+   "grade": 4,
+   "grade_reason": "与火星探索和地质学相关，适合四年级学生了解。"
+  },
+  {
+   "title": "科学家发现如何分解“永久化学物质”",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+   "summary": "科学家开发了一种新技术，可以分解难以降解的“永久化学物质”。",
+   "interpretation": "科学家找到了一种分解难以降解化学物质的方法，这有助于保护环境。",
+   "knowledge": "四下《环境与人类》",
+   "grade": 4,
+   "grade_reason": "与环境保护和化学知识相关，适合四年级学生了解。"
+  }
+ ]
+}
