@@ -1,73 +1,80 @@
 [
  {
   "source": "NASA News",
-  "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-  "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation w…",
+  "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+  "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "date": "2026-12-10"
+ },
+ {
+  "source": "NASA News",
+  "title": "A Wet Turnaround for the Four Corners",
+  "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+  "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+  "date": "2026-12-10"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+  "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+  "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based…",
   "date": "2026-12-09"
  },
  {
   "source": "NASA News",
-  "title": "Hunting for Hidden Fires in the Amazon",
-  "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-  "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+  "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+  "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+  "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Ba…",
   "date": "2026-12-09"
  },
  {
   "source": "NASA News",
-  "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-  "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-  "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes…",
+  "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+  "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+  "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
   "date": "2026-12-09"
  },
  {
   "source": "NASA News",
-  "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-  "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-  "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Amba…",
-  "date": "2026-12-08"
+  "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+  "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+  "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. Th…",
+  "date": "2026-12-09"
  },
  {
   "source": "NASA News",
-  "title": "December 2026 Satellite Puzzler",
-  "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-  "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
-  "date": "2026-12-08"
+  "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+  "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+  "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of a…",
+  "date": "2026-12-09"
  },
  {
   "source": "NASA News",
-  "title": "NASA Selects First Vendors for Space Weather Constellation",
-  "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-  "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scien…",
-  "date": "2026-12-08"
+  "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+  "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+  "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building…",
+  "date": "2026-12-09"
  },
  {
   "source": "NASA News",
-  "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-  "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-  "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Persever…",
-  "date": "2026-12-08"
+  "title": "A Colorful View from the International Space Station",
+  "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+  "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NAS…",
+  "date": "2026-12-09"
  },
  {
   "source": "NASA News",
-  "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-  "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-  "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and pa…",
-  "date": "2026-12-08"
+  "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+  "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+  "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment o…",
+  "date": "2026-12-09"
  },
  {
-  "source": "NASA News",
-  "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-  "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-  "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, wh…",
-  "date": "2026-12-08"
- },
- {
-  "source": "NASA News",
-  "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-  "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-  "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret…",
-  "date": "2026-12-08"
+  "source": "ScienceDaily-Top Science",
+  "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+  "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vul…",
+  "date": "2026-12-09"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -85,10 +92,10 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-  "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
-  "date": "2026-12-08"
+  "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+  "summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these prehistoric predators …",
+  "date": "2026-12-09"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -96,6 +103,20 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
   "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If lif…",
   "date": "2026-12-08"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+  "summary": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen observation launched a multiyear investigation involving expeditions to Mexico, detailed physical measurements, and DNA analysis. The newly identified species inhab…",
+  "date": "2026-12-09"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+  "summary": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
+  "date": "2026-12-09"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -127,13 +148,6 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
-  "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, al…",
-  "date": "2026-12-06"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "Your brain has a hidden filter that helps decide which memories to keep",
   "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
   "summary": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
@@ -161,24 +175,10 @@
   "date": "2026-12-08"
  },
  {
-  "source": "ScienceDaily-Top Science",
-  "title": "The same physics that holds matter together could be driving the universe apart",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-  "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the sam…",
-  "date": "2026-12-06"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Astronomers are running out of time to study a bizarre giant planet",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
-  "summary": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around 2033 to observe its transits.",
-  "date": "2026-12-06"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "One in five cancers may share the same hidden weakness",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-  "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein reversed …",
-  "date": "2026-12-06"
+  "source": "ScienceDaily-Technology",
+  "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+  "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more …",
+  "date": "2026-12-09"
  }
 ]

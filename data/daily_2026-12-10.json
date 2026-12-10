@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "title": "太空中的奇妙旅行：银河中心之旅",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+   "summary": "NASA发布了一张银河中心的美丽照片，让我们一起看看吧！",
+   "interpretation": "这张照片展示了银河中心的壮丽景象，让我们对宇宙有了更深的了解。",
+   "knowledge": "六上《宇宙与地球》",
+   "grade": 5,
+   "grade_reason": "图片直观，适合小学生理解宇宙的奥秘。"
+  },
+  {
+   "title": "科学家发现新的黑洞对",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "summary": "科学家使用NASA的Chandra望远镜发现了一对非常接近的黑洞。",
+   "interpretation": "黑洞是宇宙中非常神秘的天体，这对黑洞的发现让我们对宇宙有了更深的了解。",
+   "knowledge": "六上《宇宙与地球》",
+   "grade": 5,
+   "grade_reason": "黑洞是宇宙中的神秘现象，激发学生对科学的兴趣。"
+  },
+  {
+   "title": "雨水如何拯救干旱地区",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+   "summary": "卫星地图显示，秋天的雨水如何迅速缓解了西南地区的干旱。",
+   "interpretation": "雨水是自然界中的重要资源，它可以帮助我们解决干旱问题。",
+   "knowledge": "四下《水资源》",
+   "grade": 4,
+   "grade_reason": "与水资源相关，贴近小学生生活。"
+  },
+  {
+   "title": "NASA的太空探索之旅：月球基地建设",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+   "summary": "NASA选择了一家公司来支持月球基地的交通工程。",
+   "interpretation": "月球基地的建设是人类太空探索的重要一步，它将帮助我们更好地了解月球。",
+   "knowledge": "五上《宇宙与地球》",
+   "grade": 4,
+   "grade_reason": "与太空探索相关，激发学生对科学的兴趣。"
+  },
+  {
+   "title": "天气预报更精准了：NASA升级模型",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+   "summary": "NASA的全新模型系统使用卫星观测和先进的气候模型，帮助我们更好地预测天气。",
+   "interpretation": "天气预报的准确性对于我们的生活非常重要，NASA的努力让我们的天气预报更加准确。",
+   "knowledge": "五上《天气与气候》",
+   "grade": 4,
+   "grade_reason": "与天气预报相关，贴近小学生生活。"
+  }
+ ]
+}
