@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "title": "国际空间站研究推动月球和火星基础设施发展",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "summary": "国际空间站的研究帮助科学家了解如何在月球和火星上建立基地。",
+   "interpretation": "国际空间站的研究对未来的太空探索非常重要，它帮助我们了解如何在其他星球上生活。",
+   "knowledge": "五上《宇宙探索》",
+   "grade": 5,
+   "grade_reason": "与宇宙探索和太空生活相关，适合五上年级学习宇宙知识。"
+  },
+  {
+   "title": "机器人潜水器在地球最深的海沟发现火山",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "summary": "机器人潜水器在马里亚纳海沟发现了深海的火山。",
+   "interpretation": "科学家通过机器人潜水器探索深海，发现了新的火山，这有助于我们了解地球。",
+   "knowledge": "五上《地球与生命》",
+   "grade": 5,
+   "grade_reason": "与地球科学和深海探索相关，适合五上年级学习地球知识。"
+  },
+  {
+   "title": "太空中的双胞胎气旋，旋转方向相反",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+   "summary": "在印度洋上空，两个气旋旋转方向相反，就像镜像一样。",
+   "interpretation": "气旋的旋转方向可以不同，科学家通过研究这些现象来了解地球的气候。",
+   "knowledge": "四下《天气与气候》",
+   "grade": 4,
+   "grade_reason": "与气候科学相关，适合四下年级学习天气与气候的知识。"
+  },
+  {
+   "title": "NASA志愿者共同撰写科学论文",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+   "summary": "超过1000名NASA志愿者参与了科学项目，并共同撰写了科学论文。",
+   "interpretation": "普通人也可以参与科学项目，为科学研究做出贡献。",
+   "knowledge": "五上《科学探究》",
+   "grade": 4,
+   "grade_reason": "鼓励学生参与科学探究，培养科学精神。"
+  },
+  {
+   "title": "美国宇航局的项目推动飞机制造技术发展",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+   "summary": "美国宇航局的项目帮助提高飞机的生产速度。",
+   "interpretation": "科技的发展可以让我们更快地制造出更好的飞机。",
+   "knowledge": "四上《材料与结构》",
+   "grade": 4,
+   "grade_reason": "与材料科学和结构工程相关，适合四上年级学习材料知识。"
+  }
+ ]
+}
