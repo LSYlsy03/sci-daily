@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "title": "太空中的流星雨，美得像烟花",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+   "summary": "12月13-14日，双子座流星雨将点亮夜空，每小时可达50颗流星。",
+   "interpretation": "流星雨是宇宙中的小石头进入地球大气层时燃烧形成的，它们的出现让夜空变得更加美丽和神秘。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "流星雨是宇宙现象，与科学课内容直接相关，且对小学生有极大吸引力。"
+  },
+  {
+   "title": "太空中的神秘星球，消失又出现",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+   "summary": "科学家发现了一颗神秘的“消失的星球”，它的轨道被一个看不见的邻居扭曲。",
+   "interpretation": "这颗星球的存在挑战了我们对宇宙的理解，它可能揭示了行星形成和运动的新规律。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "这则新闻涉及天文学知识，与科学课内容紧密相关，且具有很高的趣味性。"
+  },
+  {
+   "title": "太空探测器发现地球的另一个面",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+   "summary": "NASA的欧罗巴快船探测器在飞越地球时，捕捉到了地球的月牙形红外图像。",
+   "interpretation": "这有助于我们更好地了解地球的表面特征，并为探索其他行星提供参考。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "这则新闻与地球科学和太空探索相关，对小学生有很强的吸引力。"
+  },
+  {
+   "title": "金属在室温下也能改变结构",
+   "source": "ScienceDaily-Technology",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+   "summary": "研究人员发现，一种金属在室温下可以通过微小钻石尖端的结构改变。",
+   "interpretation": "这一发现可能为材料科学和微电子学带来革命性的变化。",
+   "knowledge": "五上《材料》",
+   "grade": 5,
+   "grade_reason": "这则新闻涉及材料科学，与科学课内容紧密相关，且具有很高的创新性。"
+  },
+  {
+   "title": "芯片创造新颜色，解决物理难题",
+   "source": "ScienceDaily-Technology",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+   "summary": "研究人员开发了一种芯片，可以将激光光转换为三种全新的颜色。",
+   "interpretation": "这项技术可能为光学和显示技术带来新的突破。",
+   "knowledge": "五上《材料》",
+   "grade": 5,
+   "grade_reason": "这则新闻涉及光学和材料科学，与科学课内容紧密相关，且具有很高的技术含量。"
+  }
+ ]
+}

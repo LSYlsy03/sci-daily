@@ -1,52 +1,94 @@
 [
  {
   "source": "NASA News",
-  "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-  "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+  "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "date": "2026-12-12"
+ },
+ {
+  "source": "NASA News",
+  "title": "Historical Wind Tunnel Gallery",
+  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright …",
   "date": "2026-12-11"
  },
  {
   "source": "NASA News",
-  "title": "Twin Cyclones, Opposite Spin",
-  "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-  "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+  "title": "Basic Object Motion",
+  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its …",
   "date": "2026-12-11"
  },
  {
   "source": "NASA News",
-  "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-  "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-  "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible con…",
-  "date": "2026-12-10"
+  "title": "Motion of Free Falling Object",
+  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free …",
+  "date": "2026-12-11"
  },
  {
   "source": "NASA News",
-  "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-  "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-  "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective…",
-  "date": "2026-12-10"
+  "title": "Free Fall without Air Resistance",
+  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the obje…",
+  "date": "2026-12-11"
  },
  {
   "source": "NASA News",
-  "title": "Replica Spacesuit at Embassy of Italy",
-  "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-  "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event,…",
-  "date": "2026-12-10"
+  "title": "Falling Object with Air Resistance",
+  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object…",
+  "date": "2026-12-11"
  },
  {
   "source": "NASA News",
-  "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-  "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-  "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a …",
-  "date": "2026-12-10"
+  "title": "Aircraft Motion – Newton’s first law",
+  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a strai…",
+  "date": "2026-12-11"
  },
  {
   "source": "NASA News",
-  "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-  "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-  "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based…",
-  "date": "2026-12-09"
+  "title": "Aircraft Translations",
+  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or chan…",
+  "date": "2026-12-11"
+ },
+ {
+  "source": "NASA News",
+  "title": "Airplane Parts and Function",
+  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mis…",
+  "date": "2026-12-11"
+ },
+ {
+  "source": "NASA News",
+  "title": "Fuselage",
+  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powe…",
+  "date": "2026-12-11"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+  "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of…",
+  "date": "2026-12-11"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+  "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may …",
+  "date": "2026-12-11"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Cannabis may be ruining your sleep without you even realizing it",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+  "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
+  "date": "2026-12-11"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -54,6 +96,13 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
   "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial l…",
   "date": "2026-12-10"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "AI beats humans at creative writing but has one surprising weakness",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+  "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+  "date": "2026-12-11"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -85,87 +134,10 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
-  "summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
-  "date": "2026-12-10"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
   "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
   "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vul…",
   "date": "2026-12-09"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
-  "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechan…",
-  "date": "2026-12-09"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-  "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos p…",
-  "date": "2026-12-09"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
-  "summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these prehistoric predators …",
-  "date": "2026-12-09"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Saturn’s icy moon may be making alien life easier to find",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-  "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If lif…",
-  "date": "2026-12-08"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-  "summary": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen observation launched a multiyear investigation involving expeditions to Mexico, detailed physical measurements, and DNA analysis. The newly identified species inhab…",
-  "date": "2026-12-09"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
-  "summary": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
-  "date": "2026-12-09"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-  "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speed…",
-  "date": "2026-12-09"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Your brain has a hidden filter that helps decide which memories to keep",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
-  "summary": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
-  "date": "2026-12-08"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-  "summary": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system…",
-  "date": "2026-12-08"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-  "summary": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
-  "date": "2026-12-08"
  },
  {
   "source": "ScienceDaily-Technology",
@@ -173,6 +145,13 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
   "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health ris…",
   "date": "2026-12-10"
+ },
+ {
+  "source": "ScienceDaily-Technology",
+  "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+  "summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microch…",
+  "date": "2026-12-11"
  },
  {
   "source": "ScienceDaily-Technology",
