@@ -1,6 +1,13 @@
 [
  {
   "source": "NASA News",
+  "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+  "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "date": "2026-12-13"
+ },
+ {
+  "source": "NASA News",
   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
   "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
@@ -63,11 +70,53 @@
   "date": "2026-12-11"
  },
  {
-  "source": "NASA News",
-  "title": "Fuselage",
-  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powe…",
-  "date": "2026-12-11"
+  "source": "ScienceDaily-Top Science",
+  "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+  "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+  "date": "2026-12-13"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Creatine may help build muscle and strength even without exercise",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+  "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could hel…",
+  "date": "2026-12-13"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+  "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
+  "date": "2026-12-13"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+  "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer res…",
+  "date": "2026-12-13"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+  "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of…",
+  "date": "2026-12-12"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+  "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding…",
+  "date": "2026-12-12"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+  "summary": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
+  "date": "2026-12-12"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -78,10 +127,10 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-  "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may …",
-  "date": "2026-12-11"
+  "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+  "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought predictio…",
+  "date": "2026-12-12"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -89,13 +138,6 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
   "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
   "date": "2026-12-11"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-  "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial l…",
-  "date": "2026-12-10"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -113,17 +155,10 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Astronomers discover the first known “disappearing planet”",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-  "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets for…",
-  "date": "2026-12-10"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-  "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may…",
-  "date": "2026-12-10"
+  "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+  "summary": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into n…",
+  "date": "2026-12-12"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -133,31 +168,10 @@
   "date": "2026-12-10"
  },
  {
-  "source": "ScienceDaily-Top Science",
-  "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
-  "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vul…",
-  "date": "2026-12-09"
- },
- {
   "source": "ScienceDaily-Technology",
   "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
   "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
   "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health ris…",
   "date": "2026-12-10"
- },
- {
-  "source": "ScienceDaily-Technology",
-  "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
-  "summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microch…",
-  "date": "2026-12-11"
- },
- {
-  "source": "ScienceDaily-Technology",
-  "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-  "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more …",
-  "date": "2026-12-09"
  }
 ]

@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "title": "流星雨下的神秘望远镜",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+   "summary": "流星雨在神秘望远镜上空闪耀，美得像童话。",
+   "interpretation": "流星雨是宇宙中的小石头进入地球大气层时燃烧形成的，科学家用望远镜观察流星雨，可以了解宇宙的奥秘。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "流星雨与宇宙知识紧密相关，适合作为课堂拓展，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "恐龙时代的呕吐物揭示了海洋巨兽的秘密",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+   "summary": "恐龙时代的海洋巨兽通过呕吐物告诉我们它们的生活习性。",
+   "interpretation": "科学家通过研究恐龙时代的化石，可以了解古代生物的生活方式和生态环境。",
+   "knowledge": "四上《生物与环境》",
+   "grade": 5,
+   "grade_reason": "与生物进化和环境变化相关，适合作为课堂拓展，帮助学生了解生物多样性。"
+  },
+  {
+   "title": "罗马太空望远镜捕捉到银河系碰撞的壮观景象",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+   "summary": "罗马太空望远镜捕捉到银河系碰撞的壮观景象，让我们看到了宇宙的壮丽。",
+   "interpretation": "望远镜是观察宇宙的重要工具，通过望远镜，我们可以看到遥远的星系和星体。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙知识紧密相关，适合作为课堂拓展，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "鲨鱼身上的相机揭示了最大鱼的秘密生活",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+   "summary": "鲨鱼身上的相机揭示了最大鱼的秘密生活，让我们看到了海洋的奇妙。",
+   "interpretation": "科学家通过使用特殊设备，可以观察和研究海洋生物，了解它们的习性和生活环境。",
+   "knowledge": "四上《生物与环境》",
+   "grade": 5,
+   "grade_reason": "与生物多样性相关，适合作为课堂拓展，激发学生对海洋生物的兴趣。"
+  },
+  {
+   "title": "地球可能因垂死恒星的磁暴而存在",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+   "summary": "地球可能因垂死恒星的磁暴而存在，这是一个惊人的发现。",
+   "interpretation": "科学家通过研究恒星的演化过程，可以了解地球的形成和宇宙的奥秘。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙知识紧密相关，适合作为课堂拓展，激发学生对宇宙的兴趣。"
+  }
+ ]
+}
