@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "title": "太空中的海鸥星云",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+   "summary": "今天我们看到了太空中的海鸥星云，它看起来像一只飞翔的海鸥。",
+   "interpretation": "这是宇宙中的一片星云，它看起来像海鸥，因为它的形状和颜色。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "直观的宇宙现象，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "罗马太空望远镜捕捉到百万星星",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+   "summary": "罗马太空望远镜捕捉到了一个星系中的超过一百万颗星星。",
+   "interpretation": "这是利用高科技望远镜观察宇宙的成果，帮助我们更好地理解宇宙。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "展示现代科技在宇宙探索中的应用。"
+  },
+  {
+   "title": "加州海岸水温创纪录",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "summary": "加州的海水温度达到了历史新高。",
+   "interpretation": "由于厄尔尼诺现象和海洋热浪的影响，加州的海水温度异常升高，这对海洋生态系统有影响。",
+   "knowledge": "四下《环境与人类》",
+   "grade": 4,
+   "grade_reason": "与地球环境变化相关，适合环境教育。"
+  },
+  {
+   "title": "哈萨克斯坦加入阿耳忒弥斯协定",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+   "summary": "哈萨克斯坦成为第79个签署阿耳忒弥斯协定的国家。",
+   "interpretation": "这表示哈萨克斯坦支持美国领导的太空探索计划，共同推进安全的太空探索。",
+   "knowledge": "五上《宇宙探索》",
+   "grade": 4,
+   "grade_reason": "介绍国际合作在太空探索中的作用。"
+  },
+  {
+   "title": "科学家发现肌肉生长的秘密",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+   "summary": "研究发现，即使不运动，补充肌酸也能帮助人们增加肌肉和力量。",
+   "interpretation": "这项研究揭示了肌肉生长的新知识，可能对健康和运动科学有重要影响。",
+   "knowledge": "四下《人体》",
+   "grade": 4,
+   "grade_reason": "与人体健康和运动科学相关，适合健康教育。"
+  }
+ ]
+}
