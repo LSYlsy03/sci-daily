@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "title": "太阳系边缘的新发现",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+   "summary": "NASA发现太阳系边缘的新结构，太阳风保护我们的太阳系。",
+   "interpretation": "科学家发现了太阳系边缘的新结构，这些结构帮助太阳风保护我们的太阳系，避免有害辐射进入。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙知识直接相关，激发学生对宇宙的好奇心。"
+  },
+  {
+   "title": "太空船即将升空",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "summary": "NASA的太空船即将发射，前往国际空间站。",
+   "interpretation": "NASA的太空船即将发射，这将是一次重要的太空探索任务，有助于我们了解太空。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与太空探索直接相关，激发学生对太空的兴趣。"
+  },
+  {
+   "title": "星云中的秘密",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "summary": "哈勃望远镜揭示了星云中的星星形成过程。",
+   "interpretation": "哈勃望远镜拍摄到了星云中的星星形成过程，帮助我们了解星星是如何诞生的。",
+   "knowledge": "六上《宇宙》",
+   "grade": 4,
+   "grade_reason": "适合小学生理解，激发对星星形成的好奇心。"
+  },
+  {
+   "title": "太阳上的奇妙现象",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+   "summary": "太阳上出现了旋转的纤维状结构。",
+   "interpretation": "太阳上出现了旋转的纤维状结构，这些结构是太阳活动的一部分，对理解太阳非常重要。",
+   "knowledge": "六上《宇宙》",
+   "grade": 4,
+   "grade_reason": "直观展示太阳活动，有助于学生理解太阳的结构。"
+  },
+  {
+   "title": "神奇的盐湖",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+   "summary": "肯尼亚的盐湖呈现出多种颜色。",
+   "interpretation": "肯尼亚的盐湖因为含有不同矿物质而呈现出多种颜色，这是地球化学的奇妙现象。",
+   "knowledge": "四下《地球与地图》",
+   "grade": 4,
+   "grade_reason": "与地球化学知识相关，适合小学生了解地球的多样性。"
+  }
+ ]
+}

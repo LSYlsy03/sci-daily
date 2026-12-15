@@ -1,66 +1,94 @@
 [
  {
   "source": "NASA News",
-  "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-  "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-  "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+  "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+  "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation an…",
+  "date": "2026-12-15"
+ },
+ {
+  "source": "NASA News",
+  "title": "Hubble Reveals the Darker Side of Star Formation",
+  "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+  "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+  "date": "2026-12-15"
+ },
+ {
+  "source": "NASA News",
+  "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+  "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "date": "2026-12-15"
+ },
+ {
+  "source": "NASA News",
+  "title": "Many Shades of Lake Magadi",
+  "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+  "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+  "date": "2026-12-15"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA Invites Media to Boeing’s Starliner Launch",
+  "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+  "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the s…",
   "date": "2026-12-14"
  },
  {
   "source": "NASA News",
-  "title": "Record Heat in California’s Coastal Waters",
-  "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-  "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+  "title": "Cyclones Spinning in Opposite Directions",
+  "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+  "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the i…",
   "date": "2026-12-14"
  },
  {
   "source": "NASA News",
-  "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-  "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-  "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026…",
-  "date": "2026-12-13"
+  "title": "NASA Data to Discovery Challenge",
+  "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+  "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+  "date": "2026-12-14"
  },
  {
-  "source": "NASA News",
-  "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-  "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
-  "date": "2026-12-12"
+  "source": "ScienceDaily-Top Science",
+  "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+  "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved betwee…",
+  "date": "2026-12-15"
  },
  {
-  "source": "NASA News",
-  "title": "Historical Wind Tunnel Gallery",
-  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-  "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright …",
-  "date": "2026-12-11"
+  "source": "ScienceDaily-Top Science",
+  "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+  "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to mat…",
+  "date": "2026-12-15"
  },
  {
-  "source": "NASA News",
-  "title": "Basic Object Motion",
-  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its …",
-  "date": "2026-12-11"
+  "source": "ScienceDaily-Top Science",
+  "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+  "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of A…",
+  "date": "2026-12-15"
  },
  {
-  "source": "NASA News",
-  "title": "Motion of Free Falling Object",
-  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free …",
-  "date": "2026-12-11"
+  "source": "ScienceDaily-Top Science",
+  "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+  "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and …",
+  "date": "2026-12-14"
  },
  {
-  "source": "NASA News",
-  "title": "Free Fall without Air Resistance",
-  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the obje…",
-  "date": "2026-12-11"
+  "source": "ScienceDaily-Top Science",
+  "title": "Diamonds aren’t forever at eight times the speed of sound",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+  "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected beha…",
+  "date": "2026-12-14"
  },
  {
-  "source": "NASA News",
-  "title": "Falling Object with Air Resistance",
-  "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object…",
-  "date": "2026-12-11"
+  "source": "ScienceDaily-Top Science",
+  "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+  "summary": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarc…",
+  "date": "2026-12-14"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -71,10 +99,17 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Creatine may help build muscle and strength even without exercise",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-  "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could hel…",
-  "date": "2026-12-13"
+  "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+  "summary": "Ancient crystals from Western Australia have revealed compelling evidence that Earth may have been forming continents and recycling its crust more than 4 billion years ago. The discovery challenges longstanding theories about the young planet and suggests that habitable environments emerged remarkab…",
+  "date": "2026-12-15"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm",
+  "summary": "A widely prescribed osteoarthritis drug has failed a major clinical test, providing no meaningful improvement in knee pain, physical function, or joint inflammation. The unexpected findings have sent researchers back to the drawing board in their search for more effective treatments.",
+  "date": "2026-12-14"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -92,31 +127,45 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-  "summary": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and…",
-  "date": "2026-12-13"
+  "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+  "summary": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and p…",
+  "date": "2026-12-15"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-  "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding…",
-  "date": "2026-12-12"
+  "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+  "summary": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden c…",
+  "date": "2026-12-14"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-  "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought predictio…",
-  "date": "2026-12-12"
+  "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+  "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncov…",
+  "date": "2026-12-15"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Cannabis may be ruining your sleep without you even realizing it",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-  "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
-  "date": "2026-12-11"
+  "title": "One of the biggest assumptions about dark matter may be wrong",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+  "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
+  "date": "2026-12-15"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists uncover a surprising reason why some children struggle with math",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+  "summary": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could transform how educators identify and address the underlying causes o…",
+  "date": "2026-12-14"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+  "summary": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also revealed a mysterious cone-sha…",
+  "date": "2026-12-15"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -127,23 +176,23 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "AI beats humans at creative writing but has one surprising weakness",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-  "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
-  "date": "2026-12-11"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
-  "summary": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into n…",
-  "date": "2026-12-12"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
   "link": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
   "summary": "Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring the world closer to a critical climate turn…",
   "date": "2026-12-13"
+ },
+ {
+  "source": "ScienceDaily-Technology",
+  "title": "Tiny wires that outperform copper could revolutionize computer chips",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+  "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
+  "date": "2026-12-14"
+ },
+ {
+  "source": "ScienceDaily-Technology",
+  "title": "Scientists give robots glowing skin that lights up with every move",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+  "summary": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.",
+  "date": "2026-12-15"
  }
 ]
