@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "title": "太空中的小鹰星云",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+   "summary": "NASA发布了一张小鹰星云的图片，让我们看到了宇宙中的美丽。",
+   "interpretation": "这张图片展示了宇宙中一个正在形成的星云，它对研究宇宙的起源和演化非常重要。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙科学直接相关，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "科学家发现可能存在的第九行星",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+   "summary": "科学家认为在太阳系外可能存在一个巨大的行星。",
+   "interpretation": "这个发现可能会改变我们对太阳系结构的理解，也展示了天文学的进步。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙科学直接相关，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "印度北部农田大火被卫星捕捉",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+   "summary": "NASA的卫星捕捉到了印度北部农田的大火。",
+   "interpretation": "这显示了科技在监测地球环境变化中的重要作用，也让我们了解到地球面临的挑战。",
+   "knowledge": "四下《环境与人类》",
+   "grade": 4,
+   "grade_reason": "与环境保护和地球科学相关，适合小学生了解地球现状。"
+  },
+  {
+   "title": "科学家发现巨型史前蝎子",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+   "summary": "科学家发现了一个巨大的史前蝎子化石。",
+   "interpretation": "这个发现让我们对史前生物有了新的认识，也让我们思考生命的多样性和演化。",
+   "knowledge": "四下《生物的多样性》",
+   "grade": 4,
+   "grade_reason": "与生物多样性和演化相关，适合小学生了解生命科学。"
+  },
+  {
+   "title": "化学课本可能需要重写",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+   "summary": "科学家挑战了一个世纪前的化学概念。",
+   "interpretation": "这个发现可能会改变我们对化学反应的理解，也展示了科学研究的不断进步。",
+   "knowledge": "五上《化学》",
+   "grade": 4,
+   "grade_reason": "与化学科学相关，适合小学生了解科学研究的动态。"
+  }
+ ]
+}

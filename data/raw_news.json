@@ -1,52 +1,38 @@
 [
  {
   "source": "NASA News",
-  "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-  "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-  "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation an…",
+  "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+  "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation w…",
+  "date": "2026-12-16"
+ },
+ {
+  "source": "NASA News",
+  "title": "Aqua Satellite Eyes Punjab Fires",
+  "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+  "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+  "date": "2026-12-16"
+ },
+ {
+  "source": "NASA News",
+  "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+  "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+  "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demon…",
+  "date": "2026-12-16"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+  "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+  "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the …",
   "date": "2026-12-15"
  },
  {
   "source": "NASA News",
-  "title": "Hubble Reveals the Darker Side of Star Formation",
-  "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-  "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+  "title": "Great Egret at NASA Kennedy",
+  "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+  "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bi…",
   "date": "2026-12-15"
- },
- {
-  "source": "NASA News",
-  "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-  "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
-  "date": "2026-12-15"
- },
- {
-  "source": "NASA News",
-  "title": "Many Shades of Lake Magadi",
-  "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-  "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-  "date": "2026-12-15"
- },
- {
-  "source": "NASA News",
-  "title": "NASA Invites Media to Boeing’s Starliner Launch",
-  "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-  "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the s…",
-  "date": "2026-12-14"
- },
- {
-  "source": "NASA News",
-  "title": "Cyclones Spinning in Opposite Directions",
-  "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-  "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the i…",
-  "date": "2026-12-14"
- },
- {
-  "source": "NASA News",
-  "title": "NASA Data to Discovery Challenge",
-  "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-  "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-  "date": "2026-12-14"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -113,20 +99,6 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-  "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
-  "date": "2026-12-13"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-  "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer res…",
-  "date": "2026-12-13"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
   "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
   "summary": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and p…",
@@ -141,6 +113,13 @@
  },
  {
   "source": "ScienceDaily-Top Science",
+  "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+  "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and…",
+  "date": "2026-12-16"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
   "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
   "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
   "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncov…",
@@ -152,6 +131,13 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
   "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
   "date": "2026-12-15"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists discover the brain’s secret weapon against cancer",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+  "summary": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium si…",
+  "date": "2026-12-16"
  },
  {
   "source": "ScienceDaily-Top Science",
