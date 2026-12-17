@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "title": "火星车探险记：探索火星环形山边缘",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+   "summary": "火星车在环形山边缘探险，科学家们用地图找目标。",
+   "interpretation": "火星车在火星上探险，科学家通过地图找到有趣的地方进行研究，帮助我们了解火星。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "火星探险与宇宙知识直接相关，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "太空望远镜首次亮相，还能领像素！",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+   "summary": "新太空望远镜首次展示宇宙美景，还能领像素哦！",
+   "interpretation": "太空望远镜让我们看到宇宙的奇妙景象，还能参与其中，很有趣。",
+   "knowledge": "六上《工具与技术》",
+   "grade": 5,
+   "grade_reason": "结合了科技和宇宙知识，适合小学生拓展视野。"
+  },
+  {
+   "title": "从太空看地球，寻找适合居住的星球",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+   "summary": "从太空看地球，寻找可能有人居住的星球。",
+   "interpretation": "科学家从太空看地球，寻找可能有人居住的星球，探索宇宙的奥秘。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙探索和地球知识相关，激发学生对宇宙的好奇心。"
+  },
+  {
+   "title": "太空望远镜捕捉到爆炸的星星，了解宇宙的奥秘",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+   "summary": "太空望远镜捕捉到爆炸的星星，帮助我们了解宇宙。",
+   "interpretation": "科学家用望远镜捕捉到爆炸的星星，研究宇宙的奥秘，让我们更了解宇宙。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙探索和科学方法相关，适合小学生拓展知识。"
+  },
+  {
+   "title": "NASA卫星追踪生物多样性，保护地球家园",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+   "summary": "NASA卫星帮忙追踪生物多样性，保护我们的地球。",
+   "interpretation": "科学家用卫星追踪生物，保护地球上的动植物，让我们的家园更美好。",
+   "knowledge": "四下《生物与环境》",
+   "grade": 4,
+   "grade_reason": "与生物多样性保护相关，贴近小学生生活。"
+  }
+ ]
+}
