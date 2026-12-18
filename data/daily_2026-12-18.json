@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "title": "宇航员要建月球基地啦！",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "summary": "NASA计划在月球上建立基地，宇航员们要开始新的任务了！",
+   "interpretation": "NASA计划在月球上建立基地，这是人类探索太空的重要一步，将有助于我们更好地了解月球和宇宙。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 5,
+   "grade_reason": "与宇宙探索相关，激发学生对太空的兴趣，适合课堂拓展"
+  },
+  {
+   "title": "火星车发现火星上的奇怪石头",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "summary": "火星车在火星上发现了奇怪的石头，科学家们正在研究它们。",
+   "interpretation": "火星车在火星上发现了奇怪的石头，这有助于我们了解火星的地质和气候。",
+   "knowledge": "四下《地球与宇宙》",
+   "grade": 4,
+   "grade_reason": "与火星探索相关，适合四下地球与宇宙课程"
+  },
+  {
+   "title": "太空望远镜捕捉到美丽的星云",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "summary": "太空望远镜捕捉到了美丽的星云，让我们看到了宇宙的奇妙。",
+   "interpretation": "太空望远镜捕捉到了美丽的星云，这有助于我们了解宇宙的美丽和神秘。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 4,
+   "grade_reason": "与宇宙探索相关，适合六上宇宙探索课程"
+  },
+  {
+   "title": "科学家发现可以吃碳的细菌",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "summary": "科学家发现了一种可以吃碳的细菌，这有助于我们了解生物的生存方式。",
+   "interpretation": "科学家发现了一种可以吃碳的细菌，这有助于我们了解生物的多样性和生存方式。",
+   "knowledge": "四下《生物与环境》",
+   "grade": 4,
+   "grade_reason": "与生物多样性相关，适合四下生物与环境课程"
+  },
+  {
+   "title": "科学家发明了可以折叠的超级材料",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+   "summary": "科学家发明了一种可以折叠的超级材料，这有助于我们了解材料的科学。",
+   "interpretation": "科学家发明了一种可以折叠的超级材料，这有助于我们了解材料的科学和未来的应用。",
+   "knowledge": "五上《材料科学》",
+   "grade": 4,
+   "grade_reason": "与材料科学相关，适合五上材料科学课程"
+  }
+ ]
+}
