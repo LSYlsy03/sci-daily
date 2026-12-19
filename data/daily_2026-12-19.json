@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "title": "古海洋虫子揭秘5亿年前动物进化之谜",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+   "summary": "科学家发现了一种古老的海洋虫子，它们的基因帮助揭示了5亿年前动物进化的秘密。",
+   "interpretation": "科学家通过研究古老的海洋虫子，发现了关于动物进化的新知识，这对理解生命起源和演化过程非常重要。",
+   "knowledge": "六上《生物的进化》",
+   "grade": 5,
+   "grade_reason": "与生物进化相关，适合作为课堂拓展内容，激发学生对生命科学的兴趣。"
+  },
+  {
+   "title": "宇宙中最纯净的星系被发现，揭示宇宙早期秘密",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+   "summary": "天文学家偶然发现了一个几乎只由氢和氦组成的原始星系，这有助于我们了解宇宙早期星系的形成。",
+   "interpretation": "这个发现有助于我们更好地理解宇宙的早期状态，对宇宙学的研究具有重要意义。",
+   "knowledge": "五上《宇宙》",
+   "grade": 4,
+   "grade_reason": "与宇宙学相关，适合作为课堂拓展内容，拓宽学生的宇宙观。"
+  },
+  {
+   "title": "146万年前的石器工具，展现古人类智慧",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+   "summary": "科学家在中国发现了146万年前的石器工具，展示了古人类在冰河时期的先进技术。",
+   "interpretation": "这个发现挑战了我们对古人类智慧的认知，有助于我们更好地理解人类历史。",
+   "knowledge": "四上《人类历史》",
+   "grade": 4,
+   "grade_reason": "与人类历史相关，适合作为课堂拓展内容，激发学生对历史的兴趣。"
+  },
+  {
+   "title": "会变色的青蛙，揭秘青蛙如何躲避天敌",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+   "summary": "一种澳大利亚青蛙拥有会变色的皮肤，这有助于它们躲避天敌。",
+   "interpretation": "这个发现揭示了青蛙如何利用颜色变化来保护自己，对生物学研究有重要意义。",
+   "knowledge": "四下《动物的生命周期》",
+   "grade": 4,
+   "grade_reason": "与动物行为相关，适合作为课堂拓展内容，激发学生对生物学的兴趣。"
+  },
+  {
+   "title": "北极独角鲸面临新威胁，气候变化加剧食物竞争",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+   "summary": "随着北极变暖，独角鲸可能面临食物竞争加剧的威胁。",
+   "interpretation": "这个发现揭示了气候变化对北极生态系统的影响，对环境保护有重要意义。",
+   "knowledge": "五上《环境与人类》",
+   "grade": 4,
+   "grade_reason": "与环境保护相关，适合作为课堂拓展内容，提高学生的环保意识。"
+  }
+ ]
+}

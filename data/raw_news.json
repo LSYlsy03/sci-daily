@@ -1,47 +1,5 @@
 [
  {
-  "source": "NASA News",
-  "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-  "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-  "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first perm…",
-  "date": "2026-12-17"
- },
- {
-  "source": "NASA News",
-  "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-  "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-  "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of cour…",
-  "date": "2026-12-17"
- },
- {
-  "source": "NASA News",
-  "title": "Northern Coalsack Nebula",
-  "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-  "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dus…",
-  "date": "2026-12-17"
- },
- {
-  "source": "NASA News",
-  "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-  "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-  "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presenc…",
-  "date": "2026-12-17"
- },
- {
-  "source": "NASA News",
-  "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-  "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
-  "date": "2026-12-17"
- },
- {
-  "source": "NASA News",
-  "title": "Terra’s Parting Shot",
-  "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-  "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-  "date": "2026-12-17"
- },
- {
   "source": "ScienceDaily-Top Science",
   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
   "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
@@ -57,24 +15,17 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-  "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination…",
-  "date": "2026-12-17"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-  "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced …",
-  "date": "2026-12-17"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
   "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
   "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficu…",
   "date": "2026-12-16"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "This australian frog has a hidden color-shifting superpower",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+  "summary": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
+  "date": "2026-12-18"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -85,10 +36,24 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-  "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of A…",
-  "date": "2026-12-15"
+  "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+  "summary": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+  "summary": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival…",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "How prehistoric poop may have changed life on Earth forever",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+  "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to eme…",
+  "date": "2026-12-18"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -113,24 +78,31 @@
  },
  {
   "source": "ScienceDaily-Top Science",
+  "title": "Your voice may reveal how fast your brain and body are aging",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+  "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed sig…",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+  "summary": "Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome may help explain this connection, with certain antibiotics showing particularly strong associations.",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Ancient Romans may have loved this mysterious plant into extinction",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+  "summary": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually disappeared, possibly because of excessive demand, environmental changes…",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
   "title": "Ancient cave walls have been hiding human DNA for thousands of years",
   "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
   "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earli…",
   "date": "2026-12-17"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
-  "summary": "Ancient crystals from Western Australia have revealed compelling evidence that Earth may have been forming continents and recycling its crust more than 4 billion years ago. The discovery challenges longstanding theories about the young planet and suggests that habitable environments emerged remarkab…",
-  "date": "2026-12-15"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-  "summary": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and p…",
-  "date": "2026-12-15"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -141,38 +113,17 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-  "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and…",
-  "date": "2026-12-16"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-  "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncov…",
-  "date": "2026-12-15"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "One of the biggest assumptions about dark matter may be wrong",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
-  "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
-  "date": "2026-12-15"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "Scientists discover the brain’s secret weapon against cancer",
   "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
   "summary": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium si…",
   "date": "2026-12-16"
  },
  {
-  "source": "ScienceDaily-Top Science",
-  "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
-  "summary": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also revealed a mysterious cone-sha…",
-  "date": "2026-12-15"
+  "source": "ScienceDaily-Technology",
+  "title": "Engineers create revolutionary new sound technology that could transform music",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+  "summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
+  "date": "2026-12-18"
  },
  {
   "source": "ScienceDaily-Technology",
@@ -180,12 +131,5 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
   "summary": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages. The approach could unlock a largely untapped source of solar energy by harnessing infrared light that conventional silicon solar cells cannot conve…",
   "date": "2026-12-17"
- },
- {
-  "source": "ScienceDaily-Technology",
-  "title": "Scientists give robots glowing skin that lights up with every move",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
-  "summary": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.",
-  "date": "2026-12-15"
  }
 ]
