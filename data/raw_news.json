@@ -1,45 +1,80 @@
 [
  {
-  "source": "ScienceDaily-Top Science",
-  "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-  "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
-  "date": "2026-12-17"
+  "source": "NASA News",
+  "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+  "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "date": "2026-12-19"
  },
  {
-  "source": "ScienceDaily-Top Science",
-  "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-  "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
-  "date": "2026-12-17"
+  "source": "NASA News",
+  "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+  "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+  "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and lan…",
+  "date": "2026-12-19"
  },
  {
-  "source": "ScienceDaily-Top Science",
-  "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-  "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficu…",
-  "date": "2026-12-16"
+  "source": "NASA News",
+  "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+  "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+  "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space…",
+  "date": "2026-12-18"
  },
  {
-  "source": "ScienceDaily-Top Science",
-  "title": "This australian frog has a hidden color-shifting superpower",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-  "summary": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
+  "source": "NASA News",
+  "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+  "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+  "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies …",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA Takes Quantum Communications to Skies",
+  "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+  "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an init…",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "NASA News",
+  "title": "Space Station Festivities",
+  "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+  "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+  "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+  "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrat…",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "NASA News",
+  "title": "EIC: Earth Science Technology Office",
+  "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+  "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other ins…",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+  "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+  "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moon…",
+  "date": "2026-12-18"
+ },
+ {
+  "source": "NASA News",
+  "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+  "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+  "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liqu…",
   "date": "2026-12-18"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
-  "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to prese…",
-  "date": "2026-12-16"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
-  "summary": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
-  "date": "2026-12-18"
+  "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+  "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasit…",
+  "date": "2026-12-19"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -50,31 +85,17 @@
  },
  {
   "source": "ScienceDaily-Top Science",
+  "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+  "summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation…",
+  "date": "2026-12-19"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
   "title": "How prehistoric poop may have changed life on Earth forever",
   "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
   "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to eme…",
   "date": "2026-12-18"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-  "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle…",
-  "date": "2026-12-16"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-  "summary": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of our galaxy.",
-  "date": "2026-12-16"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-  "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
-  "date": "2026-12-16"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -110,13 +131,6 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
   "summary": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hid…",
   "date": "2026-12-17"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Scientists discover the brain’s secret weapon against cancer",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
-  "summary": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium si…",
-  "date": "2026-12-16"
  },
  {
   "source": "ScienceDaily-Technology",

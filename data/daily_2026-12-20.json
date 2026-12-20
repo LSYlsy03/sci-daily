@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "title": "太空中的奇妙景象：太阳全景图",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "summary": "NASA发布了一张太阳的全景图，让我们一起看看太空中的太阳吧！",
+   "interpretation": "这张全景图展示了太阳的真实面貌，让我们对太阳有了更深的了解。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 5,
+   "grade_reason": "直观展示了宇宙的奥秘，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "量子通信技术上天",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "summary": "NASA成功实现了量子通信技术，让我们一起看看这项技术是如何工作的吧！",
+   "interpretation": "量子通信技术可以提供更安全的通信方式，对未来的通信技术有重要意义。",
+   "knowledge": "五下《信息与通信技术》",
+   "grade": 5,
+   "grade_reason": "与通信技术有关，可以激发学生对信息技术的兴趣。"
+  },
+  {
+   "title": "新型飞机测试：倾斜翼测试装置",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "summary": "NASA正在测试一种新型飞机，它有倾斜的机翼，看看它的表现如何吧！",
+   "interpretation": "这种新型飞机的设计可以更好地适应垂直起降，对未来的航空技术有重要意义。",
+   "knowledge": "四下《交通工具》",
+   "grade": 4,
+   "grade_reason": "与交通工具的设计有关，可以激发学生对航空科学的兴趣。"
+  },
+  {
+   "title": "小卫星技术合作项目发布",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "summary": "NASA发布了小卫星技术合作项目，让我们一起看看这些小卫星能做什么吧！",
+   "interpretation": "小卫星技术可以帮助我们更好地探索宇宙，对未来的太空探索有重要作用。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 4,
+   "grade_reason": "与太空探索有关，可以激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "液氧推进剂技术测试",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "summary": "NASA正在测试一种新的液氧推进剂技术，看看它能否帮助我们的太空船飞得更远吧！",
+   "interpretation": "这种新的推进剂技术可以提高太空船的推力，对未来的深空探索有重要意义。",
+   "knowledge": "六上《能源》",
+   "grade": 4,
+   "grade_reason": "与能源技术有关，可以激发学生对能源科学的兴趣。"
+  }
+ ]
+}
