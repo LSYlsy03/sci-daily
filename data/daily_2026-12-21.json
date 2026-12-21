@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "title": "太空站上的圣诞派对",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "summary": "宇航员在太空站上庆祝圣诞节。",
+   "interpretation": "宇航员在太空中庆祝节日，了解太空生活的有趣之处。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙课程直接相关，激发学生对太空的兴趣。"
+  },
+  {
+   "title": "龙飞船准备探测土卫六",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "summary": "NASA的龙飞船准备前往土卫六进行探测。",
+   "interpretation": "龙飞船将探索土卫六，了解太阳系的其他星球。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙课程直接相关，激发学生对探索的兴趣。"
+  },
+  {
+   "title": "蜜蜂精子中的秘密武器",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+   "summary": "科学家发现蜜蜂精子中含有对抗寄生虫的秘密武器。",
+   "interpretation": "蜜蜂的精子中含有对抗寄生虫的成分，了解生物的防御机制。",
+   "knowledge": "四下《生物》",
+   "grade": 4,
+   "grade_reason": "与生物课程直接相关，适合四年级学生理解。"
+  },
+  {
+   "title": "微虫在火星上能活1000年",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+   "summary": "一种微小的生物在火星上能活1000多年。",
+   "interpretation": "了解微生物的生存能力，以及火星可能适合生命居住的条件。",
+   "knowledge": "五上《宇宙》",
+   "grade": 4,
+   "grade_reason": "与宇宙课程直接相关，适合四年级学生理解。"
+  },
+  {
+   "title": "声音能揭示你的年龄",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+   "summary": "通过声音可以判断你的大脑和身体年龄。",
+   "interpretation": "了解声音与生物年龄之间的关系，探索声音的奥秘。",
+   "knowledge": "四下《声音》",
+   "grade": 4,
+   "grade_reason": "与声音课程直接相关，适合四年级学生理解。"
+  }
+ ]
+}
