@@ -1,86 +1,149 @@
 [
  {
   "source": "NASA News",
-  "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-  "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt…",
+  "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+  "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+  "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our …",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA Awards Contracts to Expand Moon Base Development",
+  "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+  "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 m…",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+  "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+  "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, a…",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA Looks Ahead to Moon Base Mission Control",
+  "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+  "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+  "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+  "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "NASA News",
+  "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+  "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+  "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of…",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "NASA News",
+  "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+  "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+  "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. Spac…",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+  "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tank…",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+  "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+  "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "NASA News",
+  "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+  "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation w…",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+  "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+  "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+  "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical…",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+  "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ic…",
   "date": "2026-12-20"
  },
  {
-  "source": "NASA News",
-  "title": "Space Station Festivities",
-  "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-  "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-  "date": "2026-12-18"
- },
- {
-  "source": "NASA News",
-  "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-  "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-  "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrat…",
-  "date": "2026-12-18"
- },
- {
-  "source": "NASA News",
-  "title": "EIC: Earth Science Technology Office",
-  "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-  "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other ins…",
-  "date": "2026-12-18"
- },
- {
-  "source": "NASA News",
-  "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-  "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-  "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moon…",
-  "date": "2026-12-18"
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+  "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
+  "date": "2026-12-21"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-  "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasit…",
+  "title": "Scientists discover a better way to make materials glow in the dark",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+  "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
+  "date": "2026-12-21"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists discover a hidden weakness in “forever chemicals”",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+  "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
+  "date": "2026-12-20"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Mars may still be capable of supporting life today, scientists say",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
+  "summary": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habitability could persist today, raising intriguing possibilities for the discovery o…",
   "date": "2026-12-19"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
-  "summary": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival…",
-  "date": "2026-12-18"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-  "summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation…",
+  "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+  "summary": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.",
   "date": "2026-12-19"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "How prehistoric poop may have changed life on Earth forever",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-  "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to eme…",
-  "date": "2026-12-18"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Your voice may reveal how fast your brain and body are aging",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-  "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed sig…",
-  "date": "2026-12-18"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Ancient Romans may have loved this mysterious plant into extinction",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-  "summary": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually disappeared, possibly because of excessive demand, environmental changes…",
-  "date": "2026-12-18"
+  "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+  "summary": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of t…",
+  "date": "2026-12-19"
  },
  {
   "source": "ScienceDaily-Technology",
-  "title": "Engineers create revolutionary new sound technology that could transform music",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-  "summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
-  "date": "2026-12-18"
+  "title": "A 72-year-old invention could unlock more powerful quantum computers",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+  "summary": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several l…",
+  "date": "2026-12-19"
  }
 ]
