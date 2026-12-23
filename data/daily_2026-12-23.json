@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "title": "宇航员去月球啦！",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "summary": "宇航员们又去月球探险了，还计划建立月球基地呢！",
+   "interpretation": "NASA在2026年取得了历史性成就，不仅让宇航员再次登月，还计划建立月球基地，这是人类探索太空的重要一步。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙探索直接相关，激发学生对太空的兴趣，适合作为课堂拓展讲解。"
+  },
+  {
+   "title": "太空望远镜发现星星的舞蹈",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "summary": "太空望远镜拍到了银河系的卫星星系，星星像舞蹈一样美丽。",
+   "interpretation": "NASA的太空望远镜发现了银河系的卫星星系，展示了宇宙中星星的美丽和神秘。",
+   "knowledge": "六上《宇宙》",
+   "grade": 4,
+   "grade_reason": "适合作为宇宙探索的拓展内容，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "科学家发现月球岩石里的秘密",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+   "summary": "科学家在月球岩石里发现了地球上没有的化学物质，可能是月球古老大气层的证据。",
+   "interpretation": "科学家在月球岩石中发现了地球上没有的化学物质，这可能是月球古老大气层的证据，对研究月球历史有重要意义。",
+   "knowledge": "六上《宇宙》",
+   "grade": 4,
+   "grade_reason": "与月球探索相关，适合作为宇宙探索的拓展内容。"
+  },
+  {
+   "title": "科学家发现可以延缓衰老的海产品",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "summary": "科学家发现了一种海产品，可以改善记忆、减少大脑炎症，甚至让老鼠的头发变得年轻。",
+   "interpretation": "科学家发现了一种可以延缓衰老的海产品，这为人类抗衰老研究提供了新的思路。",
+   "knowledge": "四下《生物》",
+   "grade": 4,
+   "grade_reason": "与生物科学相关，适合作为生物课的拓展内容。"
+  },
+  {
+   "title": "科学家发现蜜蜂需要的营养",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "summary": "科学家发现了一种可以显著提高蜜蜂繁殖能力的营养素，这对于保护蜜蜂种群非常重要。",
+   "interpretation": "科学家发现了一种可以提高蜜蜂繁殖能力的营养素，这对于保护蜜蜂种群和生态平衡非常重要。",
+   "knowledge": "四下《生物》",
+   "grade": 4,
+   "grade_reason": "与生物科学相关，适合作为生物课的拓展内容。"
+  }
+ ]
+}
