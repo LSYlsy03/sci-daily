@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "title": "火星车过圣诞，快乐无比！",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "summary": "火星车在火星上过了一个快乐的圣诞节。",
+   "interpretation": "火星车在火星上继续工作，为我们带来了更多关于火星的信息，它的坚持和成功让我们感到骄傲。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 5,
+   "grade_reason": "与宇宙探索相关，激发学生对太空的兴趣，适合课堂拓展。"
+  },
+  {
+   "title": "火星车创纪录，火星表面工作时间最长！",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "summary": "火星车在火星表面的工作时间创下了新纪录。",
+   "interpretation": "火星车在火星上工作了很长时间，这展示了人类科技的强大和探索精神。",
+   "knowledge": "六上《工具与技术》",
+   "grade": 5,
+   "grade_reason": "展示科技的力量和探索精神，适合课堂拓展。"
+  },
+  {
+   "title": "月球南极要来无人机了！",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "summary": "NASA计划在月球南极使用无人机进行探索。",
+   "interpretation": "无人机将在月球南极进行科学实验，帮助我们了解月球更多秘密。",
+   "knowledge": "四下《电路》",
+   "grade": 4,
+   "grade_reason": "涉及电路和无人机技术，与科学课内容相关，适合四年级学生理解。"
+  },
+  {
+   "title": "太空中的圣诞节，好温馨！",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "summary": "宇航员在太空中庆祝圣诞节。",
+   "interpretation": "宇航员在太空中度过圣诞节，展示了人类在太空生活的能力。",
+   "knowledge": "五上《地球与宇宙》",
+   "grade": 4,
+   "grade_reason": "与太空生活相关，适合四年级学生理解。"
+  },
+  {
+   "title": "细菌变电脑，越来越强大！",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "summary": "科学家们创造了一种使用细菌的电脑。",
+   "interpretation": "这种电脑利用细菌进行计算，可能在未来帮助我们解决更复杂的问题。",
+   "knowledge": "五上《信息与通信技术》",
+   "grade": 4,
+   "grade_reason": "涉及信息技术和生物技术，与科学课内容相关，适合四年级学生理解。"
+  }
+ ]
+}

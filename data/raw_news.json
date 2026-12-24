@@ -1,6 +1,41 @@
 [
  {
   "source": "NASA News",
+  "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+  "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+  "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and …",
+  "date": "2026-12-23"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+  "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+  "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of …",
+  "date": "2026-12-23"
+ },
+ {
+  "source": "NASA News",
+  "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+  "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes),…",
+  "date": "2026-12-23"
+ },
+ {
+  "source": "NASA News",
+  "title": "Christmas in Low Earth Orbit",
+  "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+  "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the p…",
+  "date": "2026-12-23"
+ },
+ {
+  "source": "NASA News",
+  "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+  "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a p…",
+  "date": "2026-12-23"
+ },
+ {
+  "source": "NASA News",
   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, ap…",
@@ -15,30 +50,16 @@
  },
  {
   "source": "NASA News",
-  "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-  "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-  "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generat…",
-  "date": "2026-12-22"
- },
- {
-  "source": "NASA News",
-  "title": "Space Out in the Large Magellanic Cloud",
-  "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-  "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. [……",
-  "date": "2026-12-22"
- },
- {
-  "source": "NASA News",
   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-  "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte…",
+  "summary": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a profe…",
   "date": "2026-12-22"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-  "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+  "title": "A bizarre contagious cancer is spreading from fish to fish",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+  "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
   "date": "2026-12-22"
  },
  {
@@ -46,20 +67,6 @@
   "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
   "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-  "date": "2026-12-21"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-  "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-  "date": "2026-12-22"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-  "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
   "date": "2026-12-21"
  },
  {
@@ -78,10 +85,10 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-  "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ic…",
-  "date": "2026-12-20"
+  "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+  "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
+  "date": "2026-12-23"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -106,10 +113,17 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Scientists discover a hidden weakness in “forever chemicals”",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-  "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
-  "date": "2026-12-20"
+  "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+  "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+  "date": "2026-12-22"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+  "summary": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang. These mysterious cosmic objects may represent an early stage in the formation of supermassive black holes. The discovery offers a rare glimps…",
+  "date": "2026-12-23"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -117,6 +131,13 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
   "summary": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting b…",
   "date": "2026-12-22"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+  "summary": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.",
+  "date": "2026-12-23"
  },
  {
   "source": "ScienceDaily-Top Science",
