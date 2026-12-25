@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "title": "太空望远镜发现行星大气被吸走",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "summary": "哈勃望远镜发现一个行星的大气被吸向恒星。",
+   "interpretation": "科学家用望远镜看到行星大气被恒星吸走，这让我们对行星和恒星之间的相互作用有了新的认识。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙知识直接相关，激发学生对宇宙的好奇心。"
+  },
+  {
+   "title": "圣诞树形状的星团在X射线中闪耀",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "summary": "今天的天文图片展示了一个像圣诞树一样的星团，它在X射线下发光。",
+   "interpretation": "这个星团在X射线下看起来像圣诞树，让我们了解到宇宙中还有许多奇特的星体。",
+   "knowledge": "六上《宇宙》",
+   "grade": 4,
+   "grade_reason": "适合作为宇宙知识拓展，激发学生对星体的兴趣。"
+  },
+  {
+   "title": "NASA为Artemis III任务进行火箭测试",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "summary": "NASA正在为Artemis III任务准备火箭，并将在佛罗里达州的肯尼迪航天中心进行测试。",
+   "interpretation": "NASA正在为未来的月球任务做准备，这让我们了解到太空探索的进展。",
+   "knowledge": "五上《宇宙》",
+   "grade": 4,
+   "grade_reason": "与太空探索相关，适合作为课堂拓展。"
+  },
+  {
+   "title": "科学家发现一种从鱼到鱼的传染病",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+   "summary": "科学家发现了一种奇怪的癌症，它可以从一条鱼传播到另一条鱼。",
+   "interpretation": "这种癌症的发现让我们了解到生物之间可以传播疾病，提醒我们要保护生物多样性。",
+   "knowledge": "四下《生物与环境》",
+   "grade": 4,
+   "grade_reason": "与生物知识相关，适合作为课堂拓展。"
+  },
+  {
+   "title": "木头变成透明超级材料，比铝还强",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+   "summary": "瑞典科学家将木头变成了透明、柔韧的超级材料，它的强度甚至可以和铝相比。",
+   "interpretation": "这种新材料可能会改变我们的日常生活，让我们了解到科学技术的进步。",
+   "knowledge": "五上《材料》",
+   "grade": 4,
+   "grade_reason": "与材料科学相关，适合作为课堂拓展。"
+  }
+ ]
+}
