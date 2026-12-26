@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "title": "太空中的雪花天使，太美了！",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "summary": "今天我们看到了一张超级美的星星图片，它像雪花一样美丽。",
+   "interpretation": "这张图片展示了宇宙中星星形成的区域，它非常美丽，让我们更加了解宇宙。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "图片美丽，能激发学生对宇宙的兴趣，适合课堂展示。"
+  },
+  {
+   "title": "人工智能聊天，能改变你的想法？",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "summary": "和人工智能聊天五分钟，可能会让你改变一些想法。",
+   "interpretation": "人工智能可以影响我们的思考，它变得越来越聪明了。",
+   "knowledge": "五上《人工智能》",
+   "grade": 4,
+   "grade_reason": "这个话题有趣，能让学生了解人工智能的应用。"
+  },
+  {
+   "title": "狒狒也会学习，真聪明！",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "summary": "科学家发现，狒狒会为了学习而放弃容易得到的东西。",
+   "interpretation": "这个发现告诉我们，动物也有学习的欲望，它们很聪明。",
+   "knowledge": "四下《动物行为》",
+   "grade": 4,
+   "grade_reason": "这个话题能激发学生对动物行为的好奇心。"
+  },
+  {
+   "title": "地中海的巨浪要来了？",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+   "summary": "科学家警告，地中海可能会发生巨大的海啸。",
+   "interpretation": "这个新闻告诉我们，自然灾害是不可避免的，我们要学会保护自己。",
+   "knowledge": "五上《自然灾害》",
+   "grade": 3,
+   "grade_reason": "这个话题能让学生了解自然灾害，增强安全意识。"
+  },
+  {
+   "title": "北极成了鲸鱼的美食天堂",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+   "summary": "成千上万的鲸鱼在北极找到了新的食物来源。",
+   "interpretation": "这个发现告诉我们，气候变化对海洋生物有重大影响。",
+   "knowledge": "四下《气候变化》",
+   "grade": 3,
+   "grade_reason": "这个话题能让学生了解气候变化对生物的影响。"
+  }
+ ]
+}

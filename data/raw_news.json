@@ -1,17 +1,10 @@
 [
  {
   "source": "NASA News",
-  "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-  "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-  "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-  "date": "2026-12-24"
- },
- {
-  "source": "NASA News",
-  "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-  "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ…",
-  "date": "2026-12-24"
+  "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+  "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte…",
+  "date": "2026-12-25"
  },
  {
   "source": "NASA News",
@@ -21,32 +14,11 @@
   "date": "2026-12-23"
  },
  {
-  "source": "NASA News",
-  "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-  "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-  "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, ap…",
-  "date": "2026-12-22"
- },
- {
-  "source": "NASA News",
-  "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-  "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-  "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate…",
-  "date": "2026-12-22"
- },
- {
   "source": "ScienceDaily-Top Science",
   "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
   "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
   "date": "2026-12-24"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "A bizarre contagious cancer is spreading from fish to fish",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-  "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
-  "date": "2026-12-22"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -64,13 +36,6 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-  "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
-  "date": "2026-12-23"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
   "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
   "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
@@ -78,10 +43,10 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-  "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
-  "date": "2026-12-22"
+  "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+  "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
+  "date": "2026-12-25"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -92,10 +57,10 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
-  "summary": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting b…",
-  "date": "2026-12-22"
+  "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+  "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
+  "date": "2026-12-25"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -103,12 +68,5 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
   "summary": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.",
   "date": "2026-12-23"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
-  "summary": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decl…",
-  "date": "2026-12-22"
  }
 ]
