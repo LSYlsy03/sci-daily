@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "title": "肠道细菌能告诉我们什么？",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "summary": "肠道里的细菌能帮助我们发现癌症，听起来很神奇吧？",
+   "interpretation": "科学家发现肠道细菌的变化可以揭示癌症的存在，这为我们提供了新的癌症检测方法。",
+   "knowledge": "四下《人体科学》",
+   "grade": 5,
+   "grade_reason": "这个新闻与人体科学直接相关，能够引起学生的兴趣，并拓展他们对人体健康的认识。"
+  },
+  {
+   "title": "机器人解开了数学难题，你信吗？",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "summary": "一个数学难题可能被机器人解决了，听起来很神奇吧？",
+   "interpretation": "数学家用人工智能找到了一个数学难题的答案，虽然答案很复杂，但这个方法很有趣，也许能启发我们学习数学的新方法。",
+   "knowledge": "六上《数学广角》",
+   "grade": 4,
+   "grade_reason": "这个新闻可以激发学生对数学的兴趣，同时介绍人工智能在数学中的应用。"
+  },
+  {
+   "title": "记忆丢失，肠道来帮忙？",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+   "summary": "科学家发现肠道细菌可能与记忆丢失有关，听起来很神奇吧？",
+   "interpretation": "科学家发现肠道细菌可能影响大脑和肠道之间的通信，这为我们提供了新的对抗认知衰老的方法。",
+   "knowledge": "四下《人体科学》",
+   "grade": 4,
+   "grade_reason": "这个新闻与人体科学相关，能够引起学生对大脑和肠道之间关系的兴趣。"
+  },
+  {
+   "title": "北极冰层下藏着生命奇迹",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+   "summary": "北极冰层下有生命存在，听起来很神奇吧？",
+   "interpretation": "科学家发现北极冰层下有丰富的生命存在，这让我们对极地生态有了新的认识。",
+   "knowledge": "五上《地球与宇宙》",
+   "grade": 4,
+   "grade_reason": "这个新闻与地球科学相关，能够引起学生对极地生态的兴趣。"
+  },
+  {
+   "title": "亿年前花朵，藏在石头里",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "summary": "亿年前的花朵被科学家发现了，听起来很神奇吧？",
+   "interpretation": "科学家在石头里发现了亿年前的花朵化石，这让我们对地球的历史有了更深的了解。",
+   "knowledge": "五上《地球与宇宙》",
+   "grade": 4,
+   "grade_reason": "这个新闻与地球科学相关，能够引起学生对地球历史的兴趣。"
+  }
+ ]
+}

@@ -1,38 +1,24 @@
 [
  {
   "source": "NASA News",
-  "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-  "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte…",
-  "date": "2026-12-25"
- },
- {
-  "source": "NASA News",
-  "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-  "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a p…",
-  "date": "2026-12-23"
+  "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+  "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte…",
+  "date": "2026-12-26"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-  "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
-  "date": "2026-12-24"
+  "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+  "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is hig…",
+  "date": "2026-12-26"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Scientists discover a surprisingly human trait in baboons",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-  "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-  "date": "2026-12-24"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-  "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking …",
-  "date": "2026-12-24"
+  "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+  "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+  "date": "2026-12-26"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -43,17 +29,31 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-  "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
-  "date": "2026-12-25"
+  "title": "Arctic sea ice is hiding far more life than scientists expected",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+  "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean …",
+  "date": "2026-12-26"
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-  "summary": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang. These mysterious cosmic objects may represent an early stage in the formation of supermassive black holes. The discovery offers a rare glimps…",
-  "date": "2026-12-23"
+  "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+  "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named To…",
+  "date": "2026-12-26"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "James Webb spots a monster black hole from the dawn of time",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+  "summary": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes m…",
+  "date": "2026-12-26"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+  "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
+  "date": "2026-12-26"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -61,12 +61,5 @@
   "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
   "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
   "date": "2026-12-25"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
-  "summary": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.",
-  "date": "2026-12-23"
  }
 ]
