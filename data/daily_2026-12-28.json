@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "title": "流星雨瀑布奇景",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "summary": "在满雨瀑布上空，双子座流星雨划过夜空。",
+   "interpretation": "流星雨是宇宙中的小石头进入地球大气层时燃烧形成的。这个新闻告诉我们，流星雨可以在瀑布上空出现，非常神奇。",
+   "knowledge": "五上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与宇宙科学直接相关，适合作为课堂拓展，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "皮肤启发的防火涂料",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+   "summary": "科学家们受到人类皮肤的启发，发明了一种既能防火又能防水的新材料。",
+   "interpretation": "这种新材料可以用来保护我们的衣物、家具等，防止火灾发生。",
+   "knowledge": "四下《材料》",
+   "grade": 4,
+   "grade_reason": "与材料科学相关，适合作为课堂拓展，让学生了解新材料的应用。"
+  },
+  {
+   "title": "木乃伊诅咒并非超自然",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+   "summary": "科学家发现，木乃伊可能含有有害物质，但并非超自然力量。",
+   "interpretation": "这个新闻告诉我们，科学可以解释一些看似神秘的现象。",
+   "knowledge": "五上《科学探究》",
+   "grade": 4,
+   "grade_reason": "适合作为课堂拓展，让学生了解科学探究的重要性。"
+  },
+  {
+   "title": "詹姆斯·韦伯望远镜发现古老黑洞",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+   "summary": "詹姆斯·韦伯望远镜发现了一个在宇宙大爆炸后不久形成的巨大黑洞。",
+   "interpretation": "这个新闻展示了宇宙的奥秘，以及科学家如何通过望远镜探索宇宙。",
+   "knowledge": "五上《宇宙》",
+   "grade": 4,
+   "grade_reason": "适合作为课堂拓展，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "月球表面记录了爆炸星星的历史",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+   "summary": "月球表面可能记录了数亿年前爆炸星星的痕迹。",
+   "interpretation": "这个新闻展示了月球表面的奥秘，以及科学家如何通过研究月球了解宇宙。",
+   "knowledge": "五上《宇宙》",
+   "grade": 4,
+   "grade_reason": "适合作为课堂拓展，激发学生对宇宙的兴趣。"
+  }
+ ]
+}
