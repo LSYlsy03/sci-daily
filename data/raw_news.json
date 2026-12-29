@@ -1,10 +1,38 @@
 [
  {
   "source": "NASA News",
-  "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-  "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written…",
-  "date": "2026-12-27"
+  "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+  "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+  "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed…",
+  "date": "2026-12-28"
+ },
+ {
+  "source": "NASA News",
+  "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+  "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+  "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+  "date": "2026-12-28"
+ },
+ {
+  "source": "NASA News",
+  "title": "Webb Telescope Brings Hidden Stars to Light",
+  "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+  "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or…",
+  "date": "2026-12-28"
+ },
+ {
+  "source": "NASA News",
+  "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+  "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte…",
+  "date": "2026-12-28"
+ },
+ {
+  "source": "NASA News",
+  "title": "Counting Down to 2027: Four",
+  "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+  "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+  "date": "2026-12-28"
  },
  {
   "source": "NASA News",
@@ -15,6 +43,20 @@
  },
  {
   "source": "ScienceDaily-Top Science",
+  "title": "Strange distortions in cosmic light could unmask dark matter",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+  "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
+  "date": "2026-12-28"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
+  "title": "A common eye health supplement could supercharge cancer treatments",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+  "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+  "date": "2026-12-28"
+ },
+ {
+  "source": "ScienceDaily-Top Science",
   "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
   "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
   "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
@@ -22,17 +64,10 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-  "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
-  "date": "2026-12-27"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "The mummy’s curse may be real, but it’s not supernatural",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
-  "summary": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated international shipping practices could expose unsuspecting members of …",
-  "date": "2026-12-27"
+  "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+  "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+  "date": "2026-12-28"
  },
  {
   "source": "ScienceDaily-Top Science",
@@ -43,30 +78,16 @@
  },
  {
   "source": "ScienceDaily-Top Science",
-  "title": "James Webb spots a monster black hole from the dawn of time",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-  "summary": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes m…",
-  "date": "2026-12-26"
- },
- {
-  "source": "ScienceDaily-Top Science",
   "title": "Scientists discover a surprising reason why your heart can’t heal itself",
   "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
   "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
   "date": "2026-12-26"
  },
  {
-  "source": "ScienceDaily-Top Science",
-  "title": "The Moon may be hiding 100 million years of exploding stars",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
-  "summary": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how billions of meteorite impacts have mixed and buried radioactive stardust deposited by d…",
-  "date": "2026-12-27"
- },
- {
-  "source": "ScienceDaily-Top Science",
-  "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-  "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
-  "date": "2026-12-25"
+  "source": "ScienceDaily-Technology",
+  "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+  "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
+  "date": "2026-12-28"
  }
 ]

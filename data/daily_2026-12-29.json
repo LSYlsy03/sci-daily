@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "title": "NASA和40个国家一起探索月球",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "summary": "NASA将和40多个国家一起探索月球，一起建设和平、安全的太空。",
+   "interpretation": "这是一个国际合作的项目，通过探索月球，我们可以了解宇宙的奥秘，同时促进国际间的友好关系。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 5,
+   "grade_reason": "与宇宙探索相关，能激发学生的兴趣，适合课堂拓展。"
+  },
+  {
+   "title": "NASA如何评估卫星数据",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "summary": "NASA有一个项目，专门评估卫星数据的准确性。",
+   "interpretation": "这个项目帮助我们更准确地了解地球和宇宙，对科学研究非常重要。",
+   "knowledge": "四下《地球与宇宙》",
+   "grade": 4,
+   "grade_reason": "与地球科学相关，适合四下科学课内容。"
+  },
+  {
+   "title": "詹姆斯·韦伯望远镜发现隐藏的星星",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "summary": "詹姆斯·韦伯望远镜发现了一个隐藏的星星群。",
+   "interpretation": "这个望远镜让我们看到了宇宙中更多的星星，对天文学研究有很大帮助。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 4,
+   "grade_reason": "与天文学相关，能激发学生的兴趣。"
+  },
+  {
+   "title": "科学家发现宇宙中可能存在的暗物质",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+   "summary": "科学家通过模拟发现，暗物质可能在宇宙中留下了痕迹。",
+   "interpretation": "这个发现让我们对宇宙有了更深的了解，对物理学研究有很大意义。",
+   "knowledge": "六上《宇宙探索》",
+   "grade": 4,
+   "grade_reason": "与宇宙探索相关，能激发学生的兴趣。"
+  },
+  {
+   "title": "一种常见的眼健康补充剂可能有助于癌症治疗",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+   "summary": "一种常见的眼健康补充剂可能有助于癌症治疗。",
+   "interpretation": "这个发现可能为癌症治疗带来新的希望，对医学研究有很大意义。",
+   "knowledge": "四下《生物科学》",
+   "grade": 3,
+   "grade_reason": "与生物科学相关，适合四下科学课内容。"
+  }
+ ]
+}
