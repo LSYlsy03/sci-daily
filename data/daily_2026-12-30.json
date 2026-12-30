@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "title": "星际云团里的星星宝宝",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "summary": "NASA发布了一张星际云团的图片，里面有很多星星宝宝。",
+   "interpretation": "这张图片展示了宇宙中星星形成的区域，对理解宇宙和星星的诞生很重要。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "直观展示宇宙现象，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "土星的环和卫星",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "summary": "NASA发布了一张土星环和卫星的美丽图片。",
+   "interpretation": "这张图片展示了土星的环和卫星，帮助我们了解太阳系中的行星。",
+   "knowledge": "六上《宇宙》",
+   "grade": 4,
+   "grade_reason": "直观展示行星特征，适合作为课堂拓展。"
+  },
+  {
+   "title": "冰岛冰盖的数字形状",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "summary": "冰岛的冰盖形状像数字3。",
+   "interpretation": "这个现象展示了地球的自然美和地质变化，有助于学生理解地球的多样性。",
+   "knowledge": "四下《地球与地图》",
+   "grade": 4,
+   "grade_reason": "与地理知识结合，适合作为课堂拓展。"
+  },
+  {
+   "title": "月亮的光环和弧线",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "summary": "月亮上出现了光环和弧线。",
+   "interpretation": "这个现象展示了月亮的美丽和天文现象，有助于学生了解天文学。",
+   "knowledge": "四下《宇宙》",
+   "grade": 4,
+   "grade_reason": "直观展示天文现象，适合作为课堂拓展。"
+  },
+  {
+   "title": "恐龙新发现",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "summary": "科学家发现了一种新的恐龙。",
+   "interpretation": "这个发现增加了我们对恐龙多样性的了解，有助于学生了解生物进化。",
+   "knowledge": "四下《生物》",
+   "grade": 4,
+   "grade_reason": "与生物进化知识结合，适合作为课堂拓展。"
+  }
+ ]
+}
