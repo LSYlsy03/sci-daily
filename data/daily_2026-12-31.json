@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "title": "火星地表下可能藏有生命！",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+   "summary": "科学家发现火星地表下可能有生命存在，它们能从空气中获取水分。",
+   "interpretation": "科学家在火星地表下发现了可能的生命迹象，这表明生命可能存在于极端环境中，对地球生命的起源和演化有重要意义。",
+   "knowledge": "五上《地球与宇宙》",
+   "grade": 5,
+   "grade_reason": "与科学课内容直接相关，激发学生对宇宙和生命的兴趣。"
+  },
+  {
+   "title": "草莓叶能对抗帕金森病？",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+   "summary": "研究发现草莓叶中的抗氧化物质可能有助于保护大脑细胞，对抗帕金森病。",
+   "interpretation": "这项研究揭示了植物中的有益成分，对医学研究和健康饮食有重要意义。",
+   "knowledge": "四下《植物》",
+   "grade": 4,
+   "grade_reason": "与植物科学相关，适合作为课堂拓展内容。"
+  },
+  {
+   "title": "僵尸真菌的新秘密：蚂蚁尸体能坚持10个月",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+   "summary": "科学家发现僵尸真菌能让蚂蚁尸体坚持10个月，形成奇怪的‘墓地’。",
+   "interpretation": "这项研究揭示了真菌的生存策略，对生态学和生物学研究有重要意义。",
+   "knowledge": "四上《生物与环境》",
+   "grade": 4,
+   "grade_reason": "与生物科学相关，适合作为课堂拓展内容。"
+  },
+  {
+   "title": "地球裂缝弯曲了！",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+   "summary": "科学家发现缅甸地震的裂缝是弯曲的，这证实了地震断层可以沿着弯曲路径滑动。",
+   "interpretation": "这项研究有助于我们更好地理解地震的成因和预测地震风险。",
+   "knowledge": "五上《地球与宇宙》",
+   "grade": 4,
+   "grade_reason": "与地球科学相关，适合作为课堂拓展内容。"
+  },
+  {
+   "title": "140万年前的骨头揭示了神秘人类祖先的秘密",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "summary": "科学家在中国西南发现了一块140万年前的骨头，揭示了神秘人类祖先的特征。",
+   "interpretation": "这项研究有助于我们了解人类祖先的演化过程，对人类学有重要意义。",
+   "knowledge": "五上《人类与社会》",
+   "grade": 4,
+   "grade_reason": "与人类学相关，适合作为课堂拓展内容。"
+  }
+ ]
+}
