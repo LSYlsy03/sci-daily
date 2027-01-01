@@ -1,0 +1,55 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "title": "超级月亮和流星雨，NASA带你观星",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "summary": "超级月亮、流星雨和彗星，NASA教你如何观星。",
+   "interpretation": "NASA发布观星指南，让我们了解天文现象，增加对宇宙的兴趣。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与天文知识直接相关，激发学生对宇宙的兴趣。"
+  },
+  {
+   "title": "NASA的Artemis III火箭准备发射",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "summary": "NASA的Artemis III火箭正在佛罗里达肯尼迪航天中心进行发射准备。",
+   "interpretation": "NASA的太空探索项目又迈出一大步，让我们更接近月球。",
+   "knowledge": "六上《宇宙》",
+   "grade": 4,
+   "grade_reason": "与太空探索相关，适合作为课堂拓展内容。"
+  },
+  {
+   "title": "2026年发射回顾：太空探索的一年",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "summary": "回顾2026年太空发射的精彩瞬间。",
+   "interpretation": "通过回顾太空发射，了解人类太空探索的成就。",
+   "knowledge": "六上《宇宙》",
+   "grade": 4,
+   "grade_reason": "适合作为课堂拓展内容，激发学生对太空探索的兴趣。"
+  },
+  {
+   "title": "新西兰南岛上的“1”形云朵",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "summary": "新西兰南岛上空出现形状奇特的云朵，像数字“1”。",
+   "interpretation": "地球上的自然现象，让我们了解大气层的奥秘。",
+   "knowledge": "四下《大气》",
+   "grade": 3,
+   "grade_reason": "与大气现象相关，适合作为课堂拓展内容。"
+  },
+  {
+   "title": "科学家发现对抗癌症的新方法",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+   "summary": "科学家发现了一种新的抗癌化合物，有望改变癌症治疗。",
+   "interpretation": "科学家在研究植物时发现了一种对抗癌症的新方法，让我们对自然有了新的认识。",
+   "knowledge": "五下《生物与环境》",
+   "grade": 3,
+   "grade_reason": "与生物科学相关，适合作为课堂拓展内容。"
+  }
+ ]
+}
