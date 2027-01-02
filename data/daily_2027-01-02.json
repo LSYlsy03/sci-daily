@@ -1,0 +1,55 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "title": "太空中的奇妙星空地图",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "summary": "今天我们看到了南半球夏天的星空地图。",
+   "interpretation": "这是NASA发布的星空地图，展示了南半球夏天的星空，对学习天文知识很有帮助。",
+   "knowledge": "六上《宇宙》",
+   "grade": 5,
+   "grade_reason": "与天文知识直接相关，适合作为课堂拓展内容。"
+  },
+  {
+   "title": "科学家数出地球的特别数字",
+   "source": "NASA News",
+   "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "summary": "科学家们发现了地球上的特别数字。",
+   "interpretation": "科学家通过观察地球的自然现象，发现了有趣的数字，让我们对地球有了更深的了解。",
+   "knowledge": "四下《地球与地图》",
+   "grade": 4,
+   "grade_reason": "与地球科学知识相关，适合作为课堂拓展内容。"
+  },
+  {
+   "title": "宇航员将测试太空着陆系统",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "summary": "宇航员们将测试太空着陆系统。",
+   "interpretation": "宇航员们将在太空中测试新的着陆系统，这有助于我们更好地了解太空探索。",
+   "knowledge": "五上《能源与科技》",
+   "grade": 4,
+   "grade_reason": "与太空探索知识相关，适合作为课堂拓展内容。"
+  },
+  {
+   "title": "科学家发现与抑郁相关的脑细胞",
+   "source": "ScienceDaily-Top Science",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+   "summary": "科学家发现了与抑郁相关的脑细胞。",
+   "interpretation": "科学家发现了与抑郁相关的脑细胞，这有助于我们更好地了解抑郁症，并寻找治疗方法。",
+   "knowledge": "五上《生物科学》",
+   "grade": 4,
+   "grade_reason": "与生物科学知识相关，适合作为课堂拓展内容。"
+  },
+  {
+   "title": "美国宇航局获得新法案支持",
+   "source": "NASA News",
+   "link": "https://www.nasa.gov/news-release/nasa/",
+   "summary": "美国总统签署了支持美国宇航局的法案。",
+   "interpretation": "美国总统签署了法案，为美国宇航局提供了更多的资金支持，这将有助于宇航局进行更多的太空探索。",
+   "knowledge": "五上《能源与科技》",
+   "grade": 3,
+   "grade_reason": "与科技发展相关，适合作为课堂拓展内容。"
+  }
+ ]
+}
